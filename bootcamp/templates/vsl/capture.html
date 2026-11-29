@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<!--
+  BLUEPRINT BOOTCAMP TEMPLATE: VSL capture page (pop-up opt-in, sends people to watch.html)
+  Built from a live WEBRIS page. Have Claude rebuild it for your agency:
+  swap the copy, logo, client logos, video ID, calendar link and colors to match your brand.
+  Replace GTM-XXXXXXX with your own Google Tag Manager ID (Session 2, Part 5).
+-->
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Video: How We Get Law Firms Signed Cases in 30 Days | WEBRIS</title>
+<meta name="description" content="Watch the free video breakdown of how we use Meta ads to get law firms signed cases in 30 days or less.">
+<link rel="canonical" href="capture.html">
+<meta property="og:title" content="Free Video: How We Get Law Firms Signed Cases in 30 Days">
+<meta property="og:description" content="Watch the free video breakdown of how we use Meta ads to get law firms signed cases in 30 days or less.">
+<meta property="og:url" content="capture.html">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Serif+Display&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; background: #0b1526; color: #ffffff; -webkit-font-smoothing: antialiased; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+
+/* ── HERO ── */
+.hero {
+  background: linear-gradient(145deg, #171010 0%, #1e1515 30%, #252020 60%, #1a1212 100%);
+  padding: 80px 48px 80px; position: relative; overflow: hidden;
+  text-align: center;
+}
+/* Brass accent bar at top */
+.hero-accent-bar {
+  position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+  width: 120px; height: 3px; background: #c8a44e; z-index: 2;
+}
+.hero-inner {
+  max-width: 800px; margin: 0 auto; position: relative; z-index: 1;
+}
+
+/* Hero logo */
+.hero-logo {
+  display: flex; align-items: center; gap: 14px; justify-content: center;
+  margin-bottom: 40px;
+}
+.hero-logo img { height: 48px; width: auto; }
+.hero-logo span {
+  font-family: 'DM Serif Display', serif; font-weight: 400;
+  font-size: 30px; letter-spacing: 6px; color: #ffffff; text-transform: uppercase;
+}
+
+.hero h1 {
+  font-family: 'Anton', sans-serif; font-weight: 400;
+  font-size: clamp(36px, 6vw, 64px); line-height: 1.1; color: #ffffff;
+  text-transform: uppercase; margin-bottom: 40px;
+}
+.hero h1 .underline {
+  text-decoration: underline; text-decoration-color: #c8a44e;
+  text-underline-offset: 6px; text-decoration-thickness: 3px;
+}
+.hero h1 .sub {
+  display: block; font-size: clamp(20px, 3vw, 32px); font-weight: 400;
+  color: rgba(255,255,255,0.7); margin-top: 8px;
+}
+
+/* Image with play button */
+.hero-image {
+  position: relative; max-width: 700px; margin: 0 auto 40px;
+  border-radius: 12px; overflow: hidden; cursor: pointer;
+  border: 2px solid rgba(200,164,78,0.2);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+.hero-image img { width: 100%; display: block; }
+.play-overlay {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  background: rgba(0,0,0,0.25); transition: background 0.3s;
+}
+.hero-image:hover .play-overlay { background: rgba(0,0,0,0.1); }
+.play-btn {
+  width: 80px; height: 80px; border-radius: 50%; background: #1877F2;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 20px rgba(24,119,242,0.4);
+  transition: transform 0.3s;
+}
+.hero-image:hover .play-btn { transform: scale(1.1); }
+.play-btn svg { width: 32px; height: 32px; fill: #ffffff; margin-left: 4px; }
+
+/* CTA button */
+.cta-btn {
+  display: inline-block; background: #1877F2; color: #ffffff;
+  padding: 20px 48px; font-family: 'Space Grotesk', sans-serif; font-weight: 700;
+  font-size: 15px; letter-spacing: 2px; text-transform: uppercase;
+  box-shadow: 5px 5px 0 rgba(24,119,242,0.3); transition: all 0.2s;
+  border: none; cursor: pointer; text-decoration: none;
+}
+.cta-btn:hover { background: #1565d8; box-shadow: 2px 2px 0 rgba(24,119,242,0.3); transform: translate(3px, 3px); }
+
+/* ── LOGOS BAR (exact match to homepage) ── */
+.logos-bar {
+  background: #ffffff; padding: 45px 48px 80px; text-align: center;
+}
+.logos-bar h5 {
+  font-family: 'Space Grotesk', sans-serif; font-weight: 700;
+  font-size: 19px; color: #1a1a1f; margin-bottom: 32px;
+  display: flex; align-items: center; justify-content: center; gap: 20px;
+}
+.logos-bar h5::before, .logos-bar h5::after {
+  content: ''; width: 120px; height: 1px; border-top: 1px dashed #aaa;
+}
+.logos-grid {
+  max-width: 900px; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 32px 48px;
+  align-items: center; justify-items: center;
+}
+.logo-item {
+  height: 80px; width: 100%; display: flex; align-items: center; justify-content: center;
+  padding: 16px; position: relative;
+}
+.logo-item::after {
+  content: ''; position: absolute; right: -22px; top: 50%; transform: translateY(-50%);
+  width: 5px; height: 5px; border-radius: 50%; background: #c8a44e;
+}
+.logo-item:nth-child(5n)::after { display: none; }
+.logo-item img {
+  width: 100%; height: 100%; object-fit: contain;
+  filter: grayscale(100%); opacity: 0.55;
+  transition: opacity 0.2s, filter 0.2s;
+}
+.logo-item img:hover { opacity: 1; filter: grayscale(0%); }
+
+/* ── SECOND CTA SECTION ── */
+.cta-section {
+  background: #ffffff; padding: 0 48px 60px; text-align: center;
+}
+
+/* ── EMAIL MODAL ── */
+.modal-overlay {
+  position: fixed; inset: 0; z-index: 500; background: rgba(0,0,0,0.7);
+  display: none; align-items: center; justify-content: center;
+  backdrop-filter: blur(4px);
+}
+.modal-overlay.active { display: flex; }
+.modal-box {
+  background: #ffffff; border-radius: 16px; padding: 48px 40px;
+  max-width: 460px; width: 90%; position: relative; text-align: center;
+}
+.modal-close {
+  position: absolute; top: 16px; right: 16px; background: none; border: none;
+  font-size: 24px; color: #8a8892; cursor: pointer; line-height: 1;
+}
+.modal-close:hover { color: #171010; }
+.modal-box h3 {
+  font-family: 'Anton', sans-serif; font-weight: 400;
+  font-size: 28px; color: #171010; text-transform: uppercase;
+  margin-bottom: 8px; line-height: 1.2;
+}
+.modal-box p {
+  font-size: 15px; color: #5a5862; line-height: 1.5; margin-bottom: 24px;
+}
+.modal-form { display: flex; flex-direction: column; gap: 12px; }
+.modal-form input[type="email"] {
+  padding: 16px 20px; border: 2px solid #e8e6e1; border-radius: 8px;
+  font-family: 'Inter', sans-serif; font-size: 16px; color: #171010;
+  outline: none; transition: border-color 0.2s;
+}
+.modal-form input[type="email"]:focus { border-color: #1877F2; }
+.modal-form input[type="email"]::placeholder { color: #b0aeb6; }
+.modal-form button {
+  background: #1877F2; color: #ffffff; border: none; padding: 16px 32px;
+  font-family: 'Space Grotesk', sans-serif; font-weight: 700;
+  font-size: 14px; letter-spacing: 2px; text-transform: uppercase;
+  cursor: pointer; border-radius: 8px; transition: background 0.2s;
+}
+.modal-form button:hover { background: #1565d8; }
+.modal-disclaimer {
+  font-size: 11px; color: #b0aeb6; margin-top: 8px; line-height: 1.4;
+}
+
+/* ── FOOTER ── */
+.site-footer {
+  background: #0b1526; padding: 40px 48px; border-top: 1px solid rgba(255,255,255,0.06);
+}
+.footer-inner { max-width: 800px; margin: 0 auto; text-align: center; }
+.footer-logo {
+  display: flex; align-items: center; gap: 14px; justify-content: center;
+  margin-bottom: 16px;
+}
+.footer-logo img { height: 44px; width: auto; }
+.footer-logo span {
+  font-family: 'DM Serif Display', serif; font-weight: 400;
+  font-size: 28px; letter-spacing: 6px; color: #ffffff; text-transform: uppercase;
+}
+.footer-bottom {
+  padding-top: 16px; text-align: center;
+  font-size: 13px; color: #5a5862;
+}
+.footer-bottom a { color: #5a5862; text-decoration: underline; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .hero { padding: 60px 24px; }
+  .hero h1 { font-size: clamp(28px, 7vw, 48px); }
+  .hero-logo img { height: 36px; }
+  .hero-logo span { font-size: 22px; letter-spacing: 4px; }
+  .logos-bar { padding: 32px 24px 48px; }
+  .logos-grid { grid-template-columns: repeat(4, 1fr); gap: 24px 32px; }
+  .logo-item::after { display: none; }
+  .logo-item { height: 60px; padding: 10px; }
+  .cta-section { padding: 0 24px 40px; }
+  .cta-btn { padding: 16px 36px; font-size: 13px; }
+}
+@media (max-width: 600px) {
+  .hero h1 { font-size: 34px; line-height: 1.25; }
+  .hero-logo { margin-bottom: 28px; }
+  .hero-logo img { height: 32px; }
+  .hero-logo span { font-size: 18px; letter-spacing: 3px; }
+  .logos-grid { grid-template-columns: repeat(3, 1fr); gap: 16px 20px; }
+  .logo-item { height: 50px; padding: 8px; }
+  .play-btn { width: 60px; height: 60px; }
+  .play-btn svg { width: 24px; height: 24px; }
+  .modal-box { padding: 36px 24px; }
+  .modal-box h3 { font-size: 24px; }
+}
+</style>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
+<!-- End Google Tag Manager -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="hero-accent-bar"></div>
+  <!-- Shield watermark -->
+  <svg style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);opacity:0.04;width:280px;height:340px;z-index:0;" viewBox="0 0 200 240"><path d="M100 10 L180 50 L180 130 Q180 200 100 230 Q20 200 20 130 L20 50 Z" fill="none" stroke="#c8a44e" stroke-width="3"/><line x1="100" y1="70" x2="100" y2="180" stroke="#c8a44e" stroke-width="2"/><line x1="55" y1="125" x2="145" y2="125" stroke="#c8a44e" stroke-width="2"/></svg>
+  <div class="hero-inner">
+    <div class="hero-logo">
+      <img src="https://webris.org/assets/webris-logo-law-gold 2.png" alt="WEBRIS shield">
+      <span>Webris</span>
+    </div>
+
+    <h1>HOW WE GET <span class="underline">LAW FIRMS</span> MORE SIGNED CASES USING META ADS <span class="sub">(in 30 days or less)</span></h1>
+
+    <div class="hero-image" onclick="openModal()">
+      <img src="https://webris.org/assets/squeee pag eimage.png" alt="Watch the free video">
+      <div class="play-overlay">
+        <div class="play-btn">
+          <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <button class="cta-btn" onclick="openModal()">Watch Video Now</button>
+  </div>
+</section>
+
+<!-- ══ LOGOS BAR (exact homepage match) ══ -->
+<section class="logos-bar">
+  <h5>Trusted By The Nation's Top Law Firms</h5>
+  <div class="logos-grid">
+    <div class="logo-item"><img src="https://webris.org/assets/webris website logos for header ticker/Group.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/webris website logos for header ticker/LOGO-PS-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/webris website logos for header ticker/MY-personal-injury-lawyers-los-angeles-removebg-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/webris website logos for header ticker/chalik-injury-accident-logo-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/webris website logos for header ticker/default-image-removebg-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/webris website logos for header ticker/logotype-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/webris website logos for header ticker/sgf-site-logo-yoast-removebg-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/plg_damageattorneys_logo_web2-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/recent_logo_03.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/recent_logo_05.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/recent_logo_08.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/recent_logo_11.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/1000x530-e1684987726331-2.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/2d0706ae-logo_1068030000000000000000-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/65bf1902805e4b6a882bc873-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/925411_1655157294765_9254111654893925934brotmanlawlogo-removebg-preview-7.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/amc-logo-final-2.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/benji-pi-logo-png-white-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/brand.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/cropped-Obryan-law-offices-logo-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/cropped-RL-Logo-320-2.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/cropped-logo.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/header-logo-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/Criminal-Defense-Lawyer-I-Arizona-DUI-Attorney-I-Huss-Law-PLLC-copy.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/F_v2_GanimLegal-Logo_SEP22-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/SWYFT_FILINGS_LOGO_Signature_Color_1__1_-2.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/icon-removebg-preview-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/kingwell-logo-full-colour-1-2.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/logo-3.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/logo-4.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/logo-5.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/logo-chris-ligori-white_2-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/logo1-2-260x120-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/logo2-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/logo_footer-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/miami-personal-injury-lawyer-logo-e1736689735811-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/MELawyers_Logo_Horizontal_NavyAndSeafoam.png-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/MY-Logo-Personal-Injury-Lawyers-Los-Angeles-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/new-suzuki-logo-pi-criminal-defense-25.png-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/robichaud-law-thumbnail-removebg-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/rr_logo_header-2.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/sharks-white-red-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/trademark_logo.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/YM-Logo-12-e1673239322302-1.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/Clip-path-group.svg" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/Logo.png" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/NK_Logo_EmailSignature.png" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/Sweetlaw_Logo.png" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/albers_logo.png" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/69e87005b808b.image.webp" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/CitrinLaw_header-logo.avif" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/Logo-3-PNG200w.webp" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/MILAVETZ-LOGO-01.webp" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/logo-schoelle.webp" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/logo.png.webp" alt="Client"></div>
+    <div class="logo-item"><img src="https://webris.org/assets/logo@2x.webp" alt="Client"></div>
+  </div>
+</section>
+
+<!-- ══ SECOND CTA ══ -->
+<section class="cta-section">
+  <button class="cta-btn" onclick="openModal()">Watch the Free Video</button>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <img src="https://webris.org/assets/webris-logo-law-gold 2.png" alt="WEBRIS shield" style="height:44px; width:auto;">
+      <span>Webris</span>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; Webris 2026. All rights reserved. <a href="/privacy-policy/">Privacy Policy</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- ══ EMAIL MODAL ══ -->
+<div class="modal-overlay" id="emailModal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">&times;</button>
+    <h3>Where Should We Send the Video?</h3>
+    <form class="modal-form" name="vsl-optin" method="POST" data-netlify="true" onsubmit="handleSubmit(event)">
+      <input type="hidden" name="form-name" value="vsl-optin">
+      <input type="email" name="email" id="optinEmail" placeholder="Enter your law firm email address" required>
+      <button type="submit">Watch the Video Now</button>
+    </form>
+    <div class="modal-disclaimer" style="color:#c0392b; font-weight:600; font-size:12px;">This video is for law firms only. Any non-law-firm emails will not be accepted and the form will error out.</div>
+  </div>
+</div>
+
+<script>
+// Modal
+function openModal() {
+  document.getElementById('emailModal').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal() {
+  document.getElementById('emailModal').classList.remove('active');
+  document.body.style.overflow = '';
+}
+document.getElementById('emailModal').addEventListener('click', function(e) {
+  if (e.target === this) closeModal();
+});
+
+// Form submit: fire the VSL Optin conversion, save the lead, then go to the watch page
+function handleSubmit(e) {
+  e.preventDefault();
+  var email = document.getElementById('optinEmail').value;
+  var btn = e.target.querySelector('button[type="submit"]');
+  btn.textContent = 'Submitting...';
+  btn.disabled = true;
+
+  // Push email to dataLayer for GTM
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event: 'vsl_optin', email: email });
+
+  // Save the lead with Netlify Forms (shows up in your Netlify dashboard; forward it to Agency OS or your CRM)
+  fetch('/', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams({ 'form-name': 'vsl-optin', email: email }).toString()
+  })
+  .then(function() { window.location.href = 'watch.html'; })
+  .catch(function() {
+    btn.textContent = 'Watch the Video Now';
+    btn.disabled = false;
+  });;
+}
+</script>
+</body>
+</html>
