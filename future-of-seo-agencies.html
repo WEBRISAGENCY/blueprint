@@ -66,6 +66,9 @@ h1,h2{font-family:Anton,'Arial Narrow',sans-serif;font-weight:400;text-transform
 .hero .btn{margin-top:0}
 .hero .hero-cta{display:inline-block;width:auto;margin-top:30px;padding:17px 44px}
 @media (max-width:900px){.hero .hero-cta{display:block;width:100%;max-width:520px;margin:26px auto 0}}
+.hero-cta .lbl-m{display:none}
+@media (max-width:900px){.btn.nav-cta{display:none}.hero-cta .lbl-d{display:none}.hero-cta .lbl-m{display:inline}}
+
 .vid:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,14,26,.35),rgba(11,14,26,.8))}
 .vid .t{position:absolute;left:22px;top:20px;right:22px;z-index:1;font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(22px,2.4vw,30px);line-height:1.05;color:#fff}
 .vid .t span{color:var(--yellow)}
@@ -206,7 +209,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div>
         <h1>What’s the <span class="fire">future</span> of SEO agencies?</h1>
         <p class="sub">People are still searching, but <b>the clicks aren’t coming.</b> SEO agencies need a clear plan to keep making a real impact for their clients. This free video lays out that plan, year by year.</p>
-        <button class="btn hero-cta" type="button" data-open>Watch the full video</button>
+        <button class="btn hero-cta" type="button" data-open><span class="lbl-d">Watch the full video</span><span class="lbl-m">Watch the video</span></button>
       </div>
       <div>
         <div class="vstage"><div class="beams" aria-hidden="true"><i class="l" style="top: 22%; animation-delay: 0s"></i><i class="l y" style="top: 58%; animation-delay: 1.7s"></i><i class="l" style="top: 80%; animation-delay: 2.9s"></i><i class="r" style="top: 30%; animation-delay: .9s"></i><i class="r y" style="top: 70%; animation-delay: 2.4s"></i><i class="r" style="top: 12%; animation-delay: 3.3s"></i><i class="t" style="left: 28%; animation-delay: .5s"></i><i class="t" style="left: 72%; animation-delay: 2.1s"></i><i class="b" style="left: 40%; animation-delay: 1.3s"></i><i class="b" style="left: 84%; animation-delay: 3.1s"></i></div><div class="player"><button class="vid" type="button" data-open aria-label="Watch the free video" style="margin-bottom:0;background-image:url('https://embed-ssl.wistia.com/deliveries/8418305011b678c6e1870f00117a3a4c.jpg?image_crop_resized=1280x720')"><span class="play"></span></button></div></div>
