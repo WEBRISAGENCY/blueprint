@@ -258,16 +258,16 @@
 /release-notes/2026-10-14-client-portal/            /release-notes/2026-10-13-client-portal/            301!
 /release-notes/2026-11-05-proposal-builder/         /release-notes/2026-10-06-proposal-builder/         301!
 
-# --- One-Person Agency sessions moved to SEO URLs ---
-/bootcamp/session-1/   /one-person-agency/ai-agency-foundations/   301!
-/bootcamp/session-1    /one-person-agency/ai-agency-foundations/   301!
-/bootcamp/session-2/   /one-person-agency/ai-website-design/   301!
-/bootcamp/session-2    /one-person-agency/ai-website-design/   301!
-/bootcamp/session-3/   /one-person-agency/agency-content-and-facebook-ads/   301!
-/bootcamp/session-3    /one-person-agency/agency-content-and-facebook-ads/   301!
-/bootcamp/session-4/   /one-person-agency/agency-sales-process/   301!
-/bootcamp/session-4    /one-person-agency/agency-sales-process/   301!
-/bootcamp/session-5/   /one-person-agency/client-onboarding-process/   301!
-/bootcamp/session-5    /one-person-agency/client-onboarding-process/   301!
-/bootcamp/session-6/   /one-person-agency/agency-project-management/   301!
-/bootcamp/session-6    /one-person-agency/agency-project-management/   301!
+# --- One-Person Agency sessions moved to SEO URLs (root) ---
+/bootcamp/session-1/   /ai-agency-foundations/   301!
+/bootcamp/session-1    /ai-agency-foundations/   301!
+/bootcamp/session-2/   /ai-website-design/   301!
+/bootcamp/session-2    /ai-website-design/   301!
+/bootcamp/session-3/   /agency-content-and-facebook-ads/   301!
+/bootcamp/session-3    /agency-content-and-facebook-ads/   301!
+/bootcamp/session-4/   /agency-sales-process/   301!
+/bootcamp/session-4    /agency-sales-process/   301!
+/bootcamp/session-5/   /client-onboarding-process/   301!
+/bootcamp/session-5    /client-onboarding-process/   301!
+/bootcamp/session-6/   /agency-project-management/   301!
+/bootcamp/session-6    /agency-project-management/   301!
