@@ -154,8 +154,8 @@ body.ms-open .ms-left{transform:none}
 
 .aos-bar{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:center;gap:16px;background:#16213d;color:#fff;padding:10px 16px;font-family:var(--f-body);font-size:14.5px;font-weight:600;box-shadow:0 1px 6px rgba(0,0,0,.18)}
 .aos-bar span{color:#c9d2e3;font-weight:500}
-.aos-bar a{background:#2868d5;color:#fff;text-decoration:none;border-radius:6px;padding:8px 16px;font-weight:700;white-space:nowrap}
-.aos-bar a:hover{background:#1f56b8}
+.aos-bar a{background:#16a34a;color:#fff;text-decoration:none;border-radius:6px;padding:8px 16px;font-weight:700;white-space:nowrap}
+.aos-bar a:hover{background:#15803d}
 .ms-side{top:76px!important;max-height:calc(100vh - 100px)!important}
 .ms-main .page{scroll-margin-top:72px!important}
 @media(max-width:900px){.aos-bar{justify-content:center;font-size:13px;padding:8px 12px}.aos-bar span{display:none}.ms-top{top:52px!important}}
@@ -209,10 +209,35 @@ body.ms-open .ms-left{transform:none}
 .leg span{display:inline-flex;align-items:center;gap:6px}
 .leg i{width:14px;height:14px;border-radius:4px;border:1px solid #cfd6e4;background:#fff;display:inline-block}
 .leg i.h{background:#d8f5e9;border-color:#9fdcc1}
+.vid-page{padding:40px 56px 44px!important}
+.zoom{display:block;position:relative;background:#1a1a1a;border-radius:10px;overflow:hidden;text-decoration:none;box-shadow:0 18px 40px -16px rgba(0,0,0,.45)}
+.zoom-top{display:flex;align-items:center;justify-content:space-between;padding:8px 14px;background:#242424;color:#d6d6d6;font:600 12px/1 var(--f-body)}
+.zoom-top b{color:#fff;font-weight:600}
+.zoom-rec{display:inline-flex;align-items:center;gap:6px;color:#fff;background:rgba(0,0,0,.35);padding:4px 8px;border-radius:4px}
+.zoom-rec:before{content:'';width:8px;height:8px;border-radius:50%;background:#e5484d}
+.zoom-stage{position:relative;aspect-ratio:16/9;background:#000 url(/assets/bootcamp-ryan.jpg) center 30%/cover no-repeat}
+.zoom-stage:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.45))}
+.zoom-name{position:absolute;left:12px;bottom:12px;z-index:2;background:rgba(0,0,0,.6);color:#fff;font:600 13px/1 var(--f-body);padding:6px 9px;border-radius:4px}
+.zoom-play{position:absolute;left:50%;top:50%;z-index:2;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:#16a34a;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .15s}
+.zoom:hover .zoom-play{transform:translate(-50%,-50%) scale(1.07)}
+.zoom-bar{display:flex;align-items:center;justify-content:center;gap:22px;padding:10px 14px;background:#242424;color:#cfcfcf;font:500 11px/1 var(--f-body)}
+.zoom-bar span{display:flex;flex-direction:column;align-items:center;gap:5px}
+.zoom-bar i{display:block;width:18px;height:14px;border:2px solid #cfcfcf;border-radius:3px}
+.zoom-bar .leave{background:#e5484d;color:#fff;padding:7px 12px;border-radius:6px;font-weight:700;margin-left:12px}
+.vid-tiers{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.vid-tier{border:1px solid #e3e6ec;border-radius:8px;padding:16px 18px;font-family:var(--f-body)}
+.vid-tier p{margin:0}
+.vid-tier .k{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#5f6368;margin-bottom:6px}
+.vid-tier .t{font-size:16px;font-weight:700;color:#0B0E1A;margin-bottom:10px}
+.vid-tier .free{display:inline-block;font-size:13px;font-weight:700;color:#1E3A5F;background:#eef2f8;padding:6px 10px;border-radius:6px}
+.vid-tier.pro{border-color:#16a34a;background:#f3fbf5}
+.vid-tier .go{display:inline-block;font-size:14px;font-weight:700;color:#fff;background:#16a34a;padding:8px 14px;border-radius:6px;text-decoration:none}
+.vid-tier .go:hover{background:#15803d}
+@media(max-width:900px){.vid-page{padding:20px 14px 24px!important}.vid-tiers{grid-template-columns:1fr}.zoom-bar{gap:12px}.zoom-bar .opt{display:none}.zoom-play{width:64px;height:64px}}
 </style>
 </head>
 <body>
-<div class="aos-bar"><span>Run this whole process inside Agency OS.</span><a href="https://app.theblueprint.training/sign-up?plan=month">Get access to the Agency OS</a></div>
+<div class="aos-bar"><span>Get access to video trainings plus software.</span><a href="https://app.theblueprint.training/sign-up?plan=month">14-day free trial</a></div>
 <div class="ms">
 <div class="ms-main"><div class="lp-root">
 <main class="page" id="intro">
@@ -226,6 +251,18 @@ body.ms-open .ms-left{transform:none}
 <p class="group-lab">Wrap-up</p><ol class="agenda" start="7" style="counter-reset:ag 6">
 <li>Action items + Q&amp;A</li></ol>
 </main>
+<div class="page vid-page">
+<a class="zoom" href="https://app.theblueprint.training/sign-up?plan=month" aria-label="Watch the Session 5 video: start your 14-day free trial">
+<div class="zoom-top"><span><b>Session 5: Onboarding New Clients</b> · One-Person Agency Bootcamp</span><span class="zoom-rec">REC</span></div>
+<div class="zoom-stage"><span class="zoom-name">Ryan Stewart</span><span class="zoom-play"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg></span></div>
+<div class="zoom-bar"><span><i></i>Mute</span><span><i></i>Video</span><span class="opt"><i></i>Participants</span><span><i></i>Share</span><span class="opt"><i></i>Record</span><span class="leave">Leave</span></div>
+</a>
+<div class="vid-tiers">
+<div class="vid-tier"><p class="k">On this page</p><p class="t">Written trainings, prompts and SOPs</p><span class="free">Free</span></div>
+<div class="vid-tier pro"><p class="k">Members</p><p class="t">Video training plus the software</p><a class="go" href="https://app.theblueprint.training/sign-up?plan=month">Try free for 14 days</a></div>
+</div>
+</div>
+
 <main class="page" id="why-onboarding-matters">
 <section class="slide"><p class="kicker">PART 1 · INTRO</p><h2>Onboarding is incredibly important</h2><ul><li>Sales ends at a signed agreement. Onboarding picks up the second the money clears</li><li>The first two weeks set the tone for the whole relationship. A messy start is the first reason clients leave</li><li>Set it up once. Every client after that gets the same first two weeks, run by the system instead of by you</li><li>Onboarding is Sprint 1 of the client's project plan. When it closes, the service plan goes on</li></ul><figure><img src="s5img/onboard-library.jpg" alt="The Onboard a new client workflow in the Agency OS Library"><figcaption>Onboarding now runs from one workflow in the Library: type the client's name, and Claude does the rest</figcaption></figure></section></main>
 <main class="page" id="the-delivery-plan">
