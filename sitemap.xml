@@ -6,22 +6,22 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/about.html</loc>
+    <loc>https://theblueprint.training/about</loc>
     <lastmod>2026-08-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/program.html</loc>
+    <loc>https://theblueprint.training/program</loc>
     <lastmod>2026-08-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/reviews.html</loc>
+    <loc>https://theblueprint.training/reviews</loc>
     <lastmod>2026-08-09</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/sign-up.html</loc>
+    <loc>https://theblueprint.training/sign-up</loc>
     <lastmod>2026-08-09</lastmod>
     <priority>0.9</priority>
   </url>
@@ -66,17 +66,17 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/agency-os/crm.html</loc>
+    <loc>https://theblueprint.training/agency-os/crm</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/agency-os/project-management.html</loc>
+    <loc>https://theblueprint.training/agency-os/project-management</loc>
     <lastmod>2026-09-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/agency-os/reporting.html</loc>
+    <loc>https://theblueprint.training/agency-os/reporting</loc>
     <lastmod>2026-09-04</lastmod>
     <priority>0.8</priority>
   </url>
@@ -371,232 +371,232 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/contact.html</loc>
+    <loc>https://theblueprint.training/help/contact</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/add-your-first-client.html</loc>
+    <loc>https://theblueprint.training/help/add-your-first-client</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/agency-os-and-membership.html</loc>
+    <loc>https://theblueprint.training/help/agency-os-and-membership</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/agency-os-overview.html</loc>
+    <loc>https://theblueprint.training/help/agency-os-overview</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/billing.html</loc>
+    <loc>https://theblueprint.training/help/billing</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/cant-see-pipeline-or-admin.html</loc>
+    <loc>https://theblueprint.training/help/cant-see-pipeline-or-admin</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/claude-connector-not-connected.html</loc>
+    <loc>https://theblueprint.training/help/claude-connector-not-connected</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/claude.html</loc>
+    <loc>https://theblueprint.training/help/claude</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/client-list-metrics-blank.html</loc>
+    <loc>https://theblueprint.training/help/client-list-metrics-blank</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/clients-projects.html</loc>
+    <loc>https://theblueprint.training/help/clients-projects</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/connect-claude-to-agency-os.html</loc>
+    <loc>https://theblueprint.training/help/connect-claude-to-agency-os</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/connect-data-sources.html</loc>
+    <loc>https://theblueprint.training/help/connect-data-sources</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/content-production-board.html</loc>
+    <loc>https://theblueprint.training/help/content-production-board</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/export-your-data.html</loc>
+    <loc>https://theblueprint.training/help/export-your-data</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/gbp-calls-social-sections-empty.html</loc>
+    <loc>https://theblueprint.training/help/gbp-calls-social-sections-empty</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/getting-started.html</loc>
+    <loc>https://theblueprint.training/help/getting-started</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/google-drive-not-working.html</loc>
+    <loc>https://theblueprint.training/help/google-drive-not-working</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/software-and-data-you-need.html</loc>
+    <loc>https://theblueprint.training/help/software-and-data-you-need</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/integrations-api-keys.html</loc>
+    <loc>https://theblueprint.training/help/integrations-api-keys</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/integrations.html</loc>
+    <loc>https://theblueprint.training/help/integrations</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/invite-your-team.html</loc>
+    <loc>https://theblueprint.training/help/invite-your-team</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/links-tab-empty.html</loc>
+    <loc>https://theblueprint.training/help/links-tab-empty</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/log-in-to-agency-os.html</loc>
+    <loc>https://theblueprint.training/help/log-in-to-agency-os</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/lsa-not-pulling.html</loc>
+    <loc>https://theblueprint.training/help/lsa-not-pulling</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/paid-search-paid-social-not-pulling.html</loc>
+    <loc>https://theblueprint.training/help/paid-search-paid-social-not-pulling</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/pipeline-basics.html</loc>
+    <loc>https://theblueprint.training/help/pipeline-basics</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/calendar-bookings-to-pipeline.html</loc>
+    <loc>https://theblueprint.training/help/calendar-bookings-to-pipeline</loc>
     <lastmod>2026-11-07</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/call-recordings-on-a-lead.html</loc>
+    <loc>https://theblueprint.training/help/call-recordings-on-a-lead</loc>
     <lastmod>2026-11-07</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/starting-a-proposal.html</loc>
+    <loc>https://theblueprint.training/help/starting-a-proposal</loc>
     <lastmod>2026-11-07</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/seo-proposal-builder.html</loc>
+    <loc>https://theblueprint.training/help/seo-proposal-builder</loc>
     <lastmod>2026-11-07</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/ppc-proposal-builder.html</loc>
+    <loc>https://theblueprint.training/help/ppc-proposal-builder</loc>
     <lastmod>2026-11-07</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/editing-proposals-with-claude.html</loc>
+    <loc>https://theblueprint.training/help/editing-proposals-with-claude</loc>
     <lastmod>2026-11-07</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/tracking-proposals.html</loc>
+    <loc>https://theblueprint.training/help/tracking-proposals</loc>
     <lastmod>2026-11-07</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/pipeline-crm.html</loc>
+    <loc>https://theblueprint.training/help/pipeline-crm</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/pipeline-metrics-deal-velocity.html</loc>
+    <loc>https://theblueprint.training/help/pipeline-metrics-deal-velocity</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/projects-sprints-tasks.html</loc>
+    <loc>https://theblueprint.training/help/projects-sprints-tasks</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/report-empty-not-connected.html</loc>
+    <loc>https://theblueprint.training/help/report-empty-not-connected</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/report-stale-wont-refresh.html</loc>
+    <loc>https://theblueprint.training/help/report-stale-wont-refresh</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/reporting.html</loc>
+    <loc>https://theblueprint.training/help/reporting</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/roles-and-permissions.html</loc>
+    <loc>https://theblueprint.training/help/roles-and-permissions</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/share-a-client-report.html</loc>
+    <loc>https://theblueprint.training/help/share-a-client-report</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/team-access.html</loc>
+    <loc>https://theblueprint.training/help/team-access</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/team-member-didnt-get-invite.html</loc>
+    <loc>https://theblueprint.training/help/team-member-didnt-get-invite</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/team-utilization.html</loc>
+    <loc>https://theblueprint.training/help/team-utilization</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/what-claude-can-do.html</loc>
+    <loc>https://theblueprint.training/help/what-claude-can-do</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/workspace-paused.html</loc>
+    <loc>https://theblueprint.training/help/workspace-paused</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.6</priority>
   </url>
@@ -630,7 +630,7 @@
     <lastmod>2026-09-10</lastmod>
   </url>
   <url>
-    <loc>https://theblueprint.training/help/connect-chatgpt-to-agency-os.html</loc>
+    <loc>https://theblueprint.training/help/connect-chatgpt-to-agency-os</loc>
     <lastmod>2026-11-07</lastmod>
   </url>
   <url>

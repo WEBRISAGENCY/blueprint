@@ -5,7 +5,7 @@
 # Format: /old-path /new-path statusCode
 
 # --- Legacy redirects (from WP Redirection plugin) ---
-/results/                                               /reviews.html                                                                 301
+/results/                                               /reviews                                                                 301
 /tools/monthly-seo-report/                              https://theblueprint.training                                          301
 /trainings/link-building/                               https://theblueprint.training                                          301
 /agency-templates/                                      https://theblueprint.training                                          301
@@ -29,10 +29,10 @@
 /content-calendar/                                      https://lemon-attempt-fd4.notion.site/Blueprint-Community-Content-Calendar-Recordings-7d8cec6e2a194022aca40059072f5c6a 301
 /fix-agency-pricing/                                    https://theblueprint.training                                          301
 /all/                                                   https://theblueprint.training                                          301
-/strategy-call/                                         /sign-up.html                                                               301
+/strategy-call/                                         /sign-up                                                               301
 /about-old/                                             https://theblueprint.training                                          301
-/demo/                                                  /sign-up.html                                                               301
-/strategy-call-old/                                     /sign-up.html                                                               301
+/demo/                                                  /sign-up                                                               301
+/strategy-call-old/                                     /sign-up                                                               301
 /group/                                                 https://theblueprint.training                                          301
 /trainings/agency-sales/                                https://theblueprint.training                                          301
 /tools/seo-proposal-template/                           /seo-proposal/                                                              301
@@ -239,8 +239,8 @@
 /blog/seo-templates-every-agency-needs     /seo-templates-every-agency-needs/         301!
 
 # Agency OS setup stack moved into the Help Center
-/agency-os/setup-deck.html   /help/software-and-data-you-need.html   301
-/agency-os/setup.html        /help/software-and-data-you-need.html   301
+/agency-os/setup-deck.html   /help/software-and-data-you-need   301
+/agency-os/setup.html        /help/software-and-data-you-need   301
 
 # /get-started is the Agency OS paid signup lander (get-started.html).
 # It used to be forced to /sign-up.html; that redirect was removed Nov 2026 so
