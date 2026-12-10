@@ -4,6 +4,28 @@
 # Migration from WordPress to static site
 # Format: /old-path /new-path statusCode
 
+# --- Dec 2026 technical analysis: pages that returned "not found" ---
+/tools/website-quality-audit/                           /how-to-run-a-website-quality-audit/        301
+/book/                                                  /templates-and-sops/                        301
+/book-goodies/                                          /templates-and-sops/                        301
+/freebies-fb/                                           /templates-and-sops/                        301
+/linkedin-training/                                     /agency-lead-generation/                    301
+/trainings/client-onboarding/                           /client-onboarding-process/                 301
+/agency-podcast/                                        /blog/                                      301
+/paid-traffic-workshop/                                 /generate-leads-meta-ads/                   301
+/category/templates/                                    /templates-and-sops/                        301
+/event/                                                 /bootcamps/                                 301
+/tools/seo-campaign-report/                             /seo-report/                                301
+/agency-quiz/                                           /agency-training/                           301
+/agency-strategy/                                       /agency-positioning/                        301
+/tools/agency-pulse-report/                             /client-reporting/                          301
+/tools/benchmark-analysis-report/                       /seo-competitive-analysis/                  301
+/tools/google-analytics-audit/                          /templates-and-sops/                        301
+/tools/internal-link-analysis/                          /technical-seo-audit/                       301
+/trainings/target-pages/                                /keyword-research/                          301
+/wp-content/uploads/2019/02/*                           /templates-and-sops/                        301
+/wp-content/uploads/2019/03/*                           /templates-and-sops/                        301
+
 # --- Legacy redirects (from WP Redirection plugin) ---
 /results/                                               /reviews                                                                 301
 /tools/monthly-seo-report/                              https://theblueprint.training                                          301
@@ -80,7 +102,7 @@
 /blueprint-knowledge-light-v2.html         /blog/                                                                      301
 
 # --- Pages being retired → homepage ---
-/white-label-ppc/                                       https://theblueprint.training                                          301
+/white-label-ppc/                                       /add-ppc-to-seo/                                          301
 /community-rankings/                                    https://theblueprint.training                                          301
 
 # --- WP infrastructure ---
@@ -98,28 +120,28 @@
 # /agency-lead-generation/ - static page exists, no redirect needed
 /agency-offer-creation/                                 https://theblueprint.training                                          301
 # /blog/ - static page exists, no redirect needed
-/charge-more-services/                                  https://theblueprint.training                                          301
+/charge-more-services/                                  /agency-pricing-models/                                          301
 /expand-ranking-radius/                                 https://theblueprint.training                                          301
 /extend-agency-contracts/                               https://theblueprint.training                                          301
 /facebook-advertising-algorithm-changes/                https://theblueprint.training                                          301
 /get-featured-podcasts/                                 https://theblueprint.training                                          301
 /high-ticket-sales/                                     https://theblueprint.training                                          301
 /how-to-speak-at-an-seo-conference/                     https://theblueprint.training                                          301
-/keyword-intent/                                        https://theblueprint.training                                          301
+/keyword-intent/                                        /keyword-research/                                          301
 /link-building-case-study/                              https://theblueprint.training                                          301
-/link-building-pricing/                                 https://theblueprint.training                                          301
+/link-building-pricing/                                 /link-building-strategy/                                          301
 /marketing-your-agency/                                 https://theblueprint.training                                          301
 /outsource-seo/                                         https://theblueprint.training                                          301
 /sell-agency/                                           https://theblueprint.training                                          301
-/seo-agency-lead-generation/                            https://theblueprint.training                                          301
+/seo-agency-lead-generation/                            /agency-lead-generation/                                          301
 /seo-questions-1/                                       https://theblueprint.training                                          301
 /seo-tinder/                                            https://theblueprint.training                                          301
 /technical-seo-bootcamp/                                https://theblueprint.training                                          301
 /web-design-agency-seo/                                 https://theblueprint.training                                          301
 /webinar-email-sequences/                               https://theblueprint.training                                          301
 /webris/                                                https://theblueprint.training                                          301
-/why-is-my-website-losing-organic-traffic/              https://theblueprint.training                                          301
-/why-productize-agency/                                 https://theblueprint.training                                          301
+/why-is-my-website-losing-organic-traffic/              /technical-seo-audit/                                          301
+/why-productize-agency/                                 /how-to-productize-services/                                          301
 /why-seo/                                               https://theblueprint.training                                          301
 /bootcamps/                                             https://theblueprint.training                                          301
 /bootcamps/generate-leads-meta-ads/                     https://theblueprint.training                                          301
@@ -131,14 +153,14 @@
 /aleric-heck-youtube/                                   https://theblueprint.training                                          301
 /brian-dean-consulting/                                 https://theblueprint.training                                          301
 /chris-dreyer/                                          https://theblueprint.training                                          301
-/darren-shaw-local-seo/                                 https://theblueprint.training                                          301
+/darren-shaw-local-seo/                                 /local-seo/                                          301
 /david-martin/                                          https://theblueprint.training                                          301
 /garrett-mehrguth/                                      https://theblueprint.training                                          301
 /jason-hennessey/                                       https://theblueprint.training                                          301
 /jimmy-daly/                                            https://theblueprint.training                                          301
 /jj-russell/                                            https://theblueprint.training                                          301
 /joel-klettke/                                          https://theblueprint.training                                          301
-/joey-gilkey-agency-sales/                              https://theblueprint.training                                          301
+/joey-gilkey-agency-sales/                              /agency-sales-process/                                          301
 /john-doherty/                                          https://theblueprint.training                                          301
 /john-saunders/                                         https://theblueprint.training                                          301
 /julia-mccoy/                                           https://theblueprint.training                                          301
@@ -155,10 +177,10 @@
 
 # --- Removed blog posts ---
 /agency-tax-planning/                                    https://theblueprint.training                                          301
-/seo-process/                                            https://theblueprint.training                                          301
+/seo-process/                                            /ai-seo-process/                                          301
 /ahrefs-search-engine-yep/                               https://theblueprint.training                                          301
 /carrie-rose-rise-at-seven/                              https://theblueprint.training                                          301
-/nobs-links/                                             https://theblueprint.training                                          301
+/nobs-links/                                             /link-building-strategy/                                          301
 /joy-hawkins/                                            https://theblueprint.training                                          301
 
 /blueprint-os-landing.html  /agency-os/  301
