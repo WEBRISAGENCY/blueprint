@@ -1,3 +1,15 @@
+# --- Dec 2026: posts folded into the session pages ---
+/project-management-seo/            /agency-project-management/   301!
+/project-management-seo             /agency-project-management/   301!
+/seo-agency-project-management/     /agency-project-management/   301!
+/seo-agency-project-management      /agency-project-management/   301!
+/how-to-run-a-website-quality-audit/   /technical-seo-audit/   301!
+/how-to-run-a-website-quality-audit    /technical-seo-audit/   301!
+/Website-Quality-Audit              /technical-seo-audit/   301!
+/Website-Quality-Audit.html         /technical-seo-audit/   301!
+/website-quality-audit/             /technical-seo-audit/   301!
+/website-quality-audit              /technical-seo-audit/   301!
+
 # ===========================================
 # The Blueprint Training - Netlify Redirects
 # ===========================================
@@ -5,7 +17,7 @@
 # Format: /old-path /new-path statusCode
 
 # --- Dec 2026 technical analysis: pages that returned "not found" ---
-/tools/website-quality-audit/                           /how-to-run-a-website-quality-audit/        301
+/tools/website-quality-audit/                           /technical-seo-audit/        301
 /book/                                                  /templates-and-sops/                        301
 /book-goodies/                                          /templates-and-sops/                        301
 /freebies-fb/                                           /templates-and-sops/                        301
@@ -95,7 +107,7 @@
 /events/how-to-optimize-internal-links-for-seo/         https://theblueprint.training                                          301
 /blueprint-training-intro/                              https://theblueprint.training                                          301
 /trainings/project-management/                          https://theblueprint.training                                          301
-/trainings/website-quality-audit/                       https://theblueprint.training                                          301
+/trainings/website-quality-audit/                       /technical-seo-audit/                                          301
 
 # --- Blog slug change ---
 /blueprint-knowledge-light-v2              /blog/                                                                      301
@@ -239,10 +251,10 @@
 /blog/moz-vs-semrush-vs-ahrefs     /moz-vs-semrush-vs-ahrefs/         301!
 /blog/niches-for-your-agency/*   /niches-for-your-agency/:splat   301!
 /blog/niches-for-your-agency     /niches-for-your-agency/         301!
-/blog/project-management-seo/*   /project-management-seo/:splat   301!
-/blog/project-management-seo     /project-management-seo/         301!
-/blog/seo-agency-project-management/*   /seo-agency-project-management/:splat   301!
-/blog/seo-agency-project-management     /seo-agency-project-management/         301!
+/blog/project-management-seo/*   /agency-project-management/   301!
+/blog/project-management-seo     /agency-project-management/         301!
+/blog/seo-agency-project-management/*   /agency-project-management/   301!
+/blog/seo-agency-project-management     /agency-project-management/         301!
 /blog/seo-competitive-analysis/*   /seo-competitive-analysis/:splat   301!
 /blog/seo-competitive-analysis     /seo-competitive-analysis/         301!
 /blog/seo-content-training/*   /seo-content-training/:splat   301!
