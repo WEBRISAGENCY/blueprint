@@ -651,4 +651,14 @@
   <url><loc>https://theblueprint.training/help/get-started-checklist</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://theblueprint.training/help/cant-claim-subscription</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://theblueprint.training/help/google-shared-drives-not-showing</loc><lastmod>2026-12-10</lastmod></url>
+  <url>
+    <loc>https://theblueprint.training/help/custom-client-domain</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theblueprint.training/release-notes/2026-12-15-custom-client-domains/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
+  </url>
 </urlset>
