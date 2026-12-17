@@ -17,7 +17,7 @@ j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";j.async=true;j.src=
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SEO Project Management for Agencies</title>
 <link rel="canonical" href="https://theblueprint.training/project-management-seo/">
-<meta name="description" content="Scale your agency to 100+ clients with proven SEO project management systems. Workflows and processes that keep delivery on track.">
+<meta name="description" content="How to run SEO project management with AI: one plan template, six sprints, audits that turn into tasks, Claude doing the work and updating the plan, and one daily view.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Orbitron:wght@600;700;800;900&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -172,6 +172,204 @@ footer{background:#111421;border-top:1px solid rgba(255,255,255,0.06);padding:0;
   .author-bio-card{max-width:780px}
   @media (max-width:1000px){.article-content{grid-template-columns:1fr;gap:40px}.article-side{position:static}.article-body{max-width:none}}
 </style>
+<meta property="og:type" content="article">
+<meta property="og:title" content="SEO Project Management for Agencies">
+<meta property="og:description" content="How to run SEO project management with AI: one plan template, six sprints, audits that turn into tasks, Claude doing the work and updating the plan, and one daily view.">
+<meta property="og:url" content="https://theblueprint.training/project-management-seo/">
+<meta property="og:image" content="https://theblueprint.training/assets/blog/project-management-seo/agency-os-seo-plan-template.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "SEO Project Management for Agencies", "description": "How to run SEO project management with AI: one plan template, six sprints, audits that turn into tasks, Claude doing the work and updating the plan, and one daily view.", "datePublished": "2023-07-18", "dateModified": "2026-12-17", "mainEntityOfPage": "https://theblueprint.training/project-management-seo/", "image": "https://theblueprint.training/assets/blog/project-management-seo/agency-os-seo-plan-template.webp", "author": {"@type": "Person", "name": "Ryan Stewart", "url": "https://theblueprint.training/author/ryan/", "jobTitle": "Founder, The Blueprint Training and WEBRIS", "worksFor": [{"@type": "Organization", "name": "The Blueprint Training", "url": "https://theblueprint.training/"}, {"@type": "Organization", "name": "WEBRIS", "url": "https://webris.org/"}], "sameAs": ["https://www.linkedin.com/in/thedigitalmarketingconsultant/", "https://twitter.com/ryanwashere", "https://webris.org/", "https://webris.org/lawyer-up-podcast/", "https://www.amazon.com/stores/author/B0847Q4Z1K/allbooks"]}, "publisher": {"@type": "Organization", "name": "The Blueprint Training", "url": "https://theblueprint.training/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is SEO project management?", "acceptedAnswer": {"@type": "Answer", "text": "SEO project management is how an agency plans, assigns and tracks the work in an SEO campaign. Each client gets a project plan built from one SEO template, split into sprints, tasks and subtasks with owners and due dates."}}, {"@type": "Question", "name": "What are the phases of an SEO project?", "acceptedAnswer": {"@type": "Answer", "text": "Six sprints: onboarding (days 0 to 14), website and technical (days 14 to 30) and local (days 30 to 60), then content, links and reporting, which repeat every month."}}, {"@type": "Question", "name": "How do you turn an SEO audit into a project plan?", "acceptedAnswer": {"@type": "Answer", "text": "Approve or reject each finding, then send the kept ones to the plan. In Agency OS, technical findings become one task with a subtask per finding, and local SEO findings become one Local SEO actions task."}}, {"@type": "Question", "name": "Can AI manage SEO projects?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for most of the work. Claude builds the plan from the deal, does the tasks in a chat and updates the plan when they're done. A person runs the kickoff, approves every change and owns the client relationship."}}, {"@type": "Question", "name": "Do you need a separate project management tool for SEO?", "acceptedAnswer": {"@type": "Answer", "text": "No. Agency OS includes tasks, subtasks, owners, dates, repeats, content and link boards, a client portal and a daily view, all connected to Claude."}}]}</script>
+<style>
+:root{--navy:#0B0E1A;--navy2:#1B2A4A;--paper:#FBF9F4;--paperline:#ECE7DB;--green:#15803D;--red:#B91C1C;--muted:#6B7280;--line:#E3E5EA}
+.article-body .pf{background:var(--paper);border:1px solid var(--paperline);border-radius:10px;padding:28px;margin:4px 0 28px;color:var(--navy);line-height:1.35}
+.article-body .pf figcaption{margin-top:18px;padding-top:12px;border-top:1px solid var(--paperline);font-size:14px;color:var(--muted)}
+.article-body .pf figcaption .src{display:block;margin-top:4px;font-size:12.5px}
+.article-body .pf table.ft{margin:0;font-size:17px;background:transparent}
+.article-body .pf .ft th{color:#8A7F66;border-bottom:2px solid var(--navy)}
+.article-body .pf .ft td{border-bottom:1px solid var(--paperline);padding:14px 12px}
+.article-body .pf .ft.center td:not(:first-child),.article-body .pf .ft.center th:not(:first-child){text-align:center}
+.article-body .mk{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;font-weight:800;font-size:16px;flex:none;color:#fff}
+.article-body .mk.ok{background:var(--green)}
+.article-body .mk.no{background:var(--red)}
+.article-body .mk.q{background:var(--navy2)}
+.article-body .chk{list-style:none;margin:0!important;display:grid;gap:14px}
+.article-body .chk.c2{grid-template-columns:1fr 1fr}
+.article-body .chk li{display:flex;gap:14px;align-items:flex-start;margin:0!important}
+.article-body .chk b{display:block;font-size:20px;line-height:1.25}
+.article-body .chk span{display:block;color:var(--muted);font-size:15.5px;margin-top:2px}
+.article-body .chk+.chk{margin-top:18px!important;padding-top:18px;border-top:2px dashed var(--paperline)}
+.article-body .vs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.article-body .vs .col{background:#fff;border:1px solid var(--paperline);border-radius:8px;padding:20px}
+.article-body .vs h5{font:400 24px Anton,sans-serif;text-transform:uppercase;margin-bottom:14px}
+.article-body .vs .bad h5{color:var(--red)}
+.article-body .vs .good h5{color:var(--green)}
+.article-body .vs ul{list-style:none;margin:0!important}
+.article-body .vs li{display:flex;gap:10px;align-items:center;font-size:18px;font-weight:600;margin-bottom:12px!important}
+.article-body .vs .bad li{color:#6B7280;text-decoration:line-through;text-decoration-color:rgba(185,28,28,.5)}
+.article-body .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.article-body .tri>div{background:#fff;border:1px solid var(--paperline);border-radius:8px;padding:18px;display:flex;flex-direction:column}
+.article-body .tri em,.article-body .big3 em,.article-body .flow em{font:400 30px Anton,sans-serif;color:var(--yellow);font-style:normal;-webkit-text-stroke:.5px #B08B00}
+.article-body .tri b{font-size:21px;margin:4px 0 6px}
+.article-body .tri p{font-size:15.5px;color:var(--muted);flex:1;margin:0 0 12px}
+.article-body .fix{display:flex;gap:8px;align-items:center;font-weight:700;font-size:15px;color:var(--green)}
+.article-body .fix .mk{width:22px;height:22px;font-size:13px}
+.article-body .kick{font:800 13px Figtree;text-transform:uppercase;letter-spacing:.7px;color:#8A7F66;margin-bottom:12px}
+.article-body .chart{width:100%;height:auto;display:block}
+.article-body .chart .cl{font:700 22px Figtree;fill:#0B0E1A}
+.article-body .chart .cv{font:400 36px Anton;fill:#0B0E1A}
+.article-body .chart .ax{font:600 13px Figtree;fill:#6B7280;text-anchor:middle}
+.article-body .chart .lg{font:700 17px Figtree}
+.article-body .serp{display:grid;gap:8px;margin-bottom:16px}
+.article-body .serp .z{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:12px;background:#fff;border:1px solid var(--paperline);border-left:6px solid var(--navy2);border-radius:6px;padding:12px 14px}
+.article-body .serp .z em{font:400 26px Anton;font-style:normal}
+.article-body .serp .z b{font-size:18px}
+.article-body .serp .z span{font-size:14px;color:var(--muted)}
+.article-body .serp .z1,.article-body .serp .z2{border-left-color:#F7C600}
+.article-body .serp .z3{border-left-color:#2F6BFF}
+.article-body .serp .z4{border-left-color:#15803D}
+.article-body .serp .z6{border-left-color:#7C3AED;margin-top:10px}
+.article-body .shot{border:2px dashed #C9BFA6;border-radius:8px;background:repeating-linear-gradient(135deg,#fff,#fff 12px,#FAF6EC 12px,#FAF6EC 24px);padding:26px;text-align:center;color:#6B5E3E}
+.article-body .shot svg{display:block;margin:0 auto 6px}
+.article-body .shot b{display:block;font:800 13px Figtree;text-transform:uppercase;letter-spacing:.8px}
+.article-body .shot p{margin:8px auto;font-size:17px;color:var(--navy);max-width:520px}
+.article-body .shot span{font-size:13px}
+.article-body .shot.data{border-color:#9DB5E8;color:#2F4F8F;background:repeating-linear-gradient(135deg,#fff,#fff 12px,#F2F6FD 12px,#F2F6FD 24px)}
+.article-body .big3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.article-body .big3 div{background:#fff;border:1px solid var(--paperline);border-radius:8px;padding:20px}
+.article-body .big3 b{display:block;font-size:22px;line-height:1.2;margin-top:4px}
+.article-body .map .row{display:grid;grid-template-columns:1fr 28px 1fr;align-items:center;margin-bottom:10px}
+.article-body .map .a{background:#fff;border:1px solid var(--paperline);padding:12px 14px;border-radius:6px;font-weight:600;font-size:16.5px}
+.article-body .map .b{background:var(--navy);color:#fff;padding:12px 14px;border-radius:6px;font-weight:700;font-size:16.5px}
+.article-body .map i,.article-body .flow>i{font-style:normal;text-align:center;font-weight:800;color:#B08B00;font-size:20px}
+.article-body .split{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.article-body .split>div{background:#fff;border:1px solid var(--paperline);border-radius:8px;padding:22px}
+.article-body .split b{font:400 64px/1 Anton;display:block}
+.article-body .split span{font-weight:800;font-size:20px;display:block;margin:6px 0}
+.article-body .split p{margin:0;color:var(--muted);font-size:16px}
+.article-body .split .hl{background:var(--navy);color:#fff;border-color:var(--navy)}
+.article-body .split .hl b{color:var(--yellow)}
+.article-body .split .hl p{color:#B5BACB}
+.article-body .secs{list-style:none;margin:0!important;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.article-body .secs li{display:grid;grid-template-columns:36px 1fr;column-gap:10px;background:#fff;border:1px solid var(--paperline);border-left:6px solid var(--navy2);border-radius:6px;padding:10px 12px;margin:0!important}
+.article-body .secs li.pl{border-left-color:var(--yellow);background:#FFFBEA}
+.article-body .secs em{grid-row:span 2;font:400 26px Anton;font-style:normal;align-self:center}
+.article-body .secs b{font-size:17px}
+.article-body .secs span{font-size:14px;color:var(--muted)}
+.article-body .legend{display:flex;gap:18px;margin-top:12px;font-size:14px;font-weight:700}
+.article-body .legend span:before{content:"";display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.article-body .legend .au:before{background:var(--navy2)}
+.article-body .legend .pl:before{background:var(--yellow)}
+.article-body .gridwrap{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center}
+.article-body .grid{display:grid;grid-template-columns:repeat(7,42px);gap:4px}
+.article-body .grid span{height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:13px}
+.article-body .gl p{font-size:17px;margin-bottom:10px}
+.article-body .note,.article-body .fn{font-size:14px!important;color:var(--muted);margin:12px 0 0!important}
+.article-body .tl .tlh,.article-body .tl .tlr{display:grid;grid-template-columns:120px 1fr;align-items:center;gap:10px}
+.article-body .tl .tlh{grid-template-columns:120px repeat(6,1fr)}
+.article-body .tl .tlh span{font-weight:800;font-size:13px;color:#8A7F66;text-align:center}
+.article-body .tlr{margin-top:8px}
+.article-body .tlr>span{font-weight:700;font-size:16px}
+.article-body .tlt{display:grid;grid-template-columns:repeat(6,1fr);background:#fff;border:1px solid var(--paperline);border-radius:6px;height:30px;padding:4px}
+.article-body .tlt i{background:var(--navy2);border-radius:4px}
+.article-body .tlr:nth-child(odd) .tlt i{background:#C9A100}
+.article-body .ph{color:#9A6B00;font-weight:700;background:#FFF4C2;padding:1px 6px;border-radius:4px}
+.article-body .bands>div{border-radius:6px;padding:16px 18px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.article-body .bands b{font:400 26px Anton;text-transform:uppercase}
+.article-body .bands span{font-size:15.5px;text-align:right}
+.article-body .b3{background:var(--navy);color:#fff}
+.article-body .b2{background:#fff;border:1px solid var(--paperline)}
+.article-body .b1{background:#EFEAE0;color:#6B5E3E}
+.article-body .bands .here{background:var(--yellow);font-weight:800;justify-content:center;font-size:18px;padding:12px;margin:6px 0;border:3px dashed var(--navy)}
+.article-body .bands .b2{margin-bottom:6px}
+.article-body .calc>div{display:flex;justify-content:space-between;align-items:center;padding:14px 4px;border-bottom:1px solid var(--paperline);font-size:18px}
+.article-body .calc .tot{border-bottom:3px solid var(--navy);font-weight:800}
+.article-body .ceil{display:grid;grid-template-columns:1.6fr 1fr;gap:12px;align-items:end}
+.article-body .ceil>div{border-radius:8px;padding:22px}
+.article-body .ceil span{display:block;font-weight:700}
+.article-body .ceil b{display:block;font:400 48px/1.05 Anton;margin:8px 0 2px}
+.article-body .ceil em{font-style:normal;color:inherit;opacity:.75;font-size:14px}
+.article-body .ceil .pi{background:var(--navy);color:#fff;min-height:200px}
+.article-body .ceil .pi b{color:var(--yellow)}
+.article-body .ceil .pw{background:#fff;border:1px solid var(--paperline)}
+.article-body .ceil .pw b{font-size:26px}
+.article-body .arrow{margin-top:14px;font-weight:800;color:#9A7A00;font-size:16px}
+.article-body .ft.obj td:first-child{font-weight:700;color:var(--navy);width:38%}
+.article-body .flow{display:flex;align-items:stretch;gap:6px;flex-wrap:wrap}
+.article-body .flow .st{flex:1 1 110px;background:#fff;border:1px solid var(--paperline);border-radius:8px;padding:14px}
+.article-body .flow .st b{display:block;font-size:17px;line-height:1.2;margin:2px 0 4px}
+.article-body .flow .st span{font-size:13.5px;color:var(--muted)}
+.article-body .flow>i{align-self:center}
+.article-body .flow+.shot{margin-top:16px}
+.article-body .gq{background:#fff!important;color:var(--navy)!important;border-left:6px solid #2F6BFF!important;font-size:22px!important;margin-bottom:16px!important}
+.article-body .gq cite{display:block;margin-top:10px;font-size:14px;font-style:normal;color:var(--muted);font-weight:600}
+.article-body .cta{background:var(--navy);color:#fff;padding:36px 32px;border-radius:10px;margin-top:8px}
+.article-body .cta h2{color:#fff!important}
+.article-body .cta p{color:#C9CDDA}
+.article-body .btn{display:inline-block;background:var(--yellow);color:var(--navy)!important;font:800 18px 'Barlow Condensed',sans-serif;text-transform:uppercase;padding:16px 26px;text-decoration:none;margin-top:6px}
+.article-body .bio{display:flex;gap:16px;margin-top:48px;padding-top:28px;border-top:1px solid var(--line);font-size:16px}
+.article-body .bio b{color:var(--navy)}
+.article-body .bio p{margin:4px 0 0}
+.article-body .pf{font-family:Figtree,sans-serif}
+.article-body .pf p{font-size:inherit;line-height:1.4;color:inherit;margin-bottom:0}
+.article-body .pf ul,.article-body .pf ol{padding-left:0;list-style:none;margin-bottom:0}
+.article-body .pf li{font-size:inherit;line-height:1.35;color:inherit;padding:0;display:flex}
+.article-body .secs li{display:grid}
+.article-body .vs h5,.article-body .tri em,.article-body .big3 em,.article-body .flow em,.article-body .secs em,.article-body .split b,.article-body .bands b,.article-body .ceil b,.article-body .serp .z em{font-family:Anton,sans-serif}
+.article-body .shot p{margin:8px auto}
+.article-body .gq{border-left:6px solid #2F6BFF;background:#fff}.article-body .gq p{font-style:normal;font-size:20px;color:#0B0E1A;font-weight:600}
+.article-body .toc{background:#F7F8FA;border:1px solid rgba(0,0,0,.08);padding:20px 24px;margin:28px 0}
+.article-body .toc b{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:#6B7280}
+.article-body .toc ol{margin:10px 0 0;padding-left:20px;columns:2;column-gap:28px}.article-body .toc li{font-size:15px;line-height:1.5;padding:2px 0;break-inside:avoid}
+.article-body .toc a{text-decoration:none;color:#1E3A5F;font-weight:600}
+.article-body hr{border:0;height:4px;width:56px;background:#F7C600;margin:48px 0 0}
+.article-body hr+h2{border-top:none;padding-top:24px}
+.article-body .post-cta{background:#0B0E1A;padding:32px 28px;margin-top:40px}
+.article-body .post-cta h2{color:#fff;border:none;padding:0;margin:0 0 12px}
+.article-body .post-cta p{color:#C8CEDF}
+.article-body .post-cta .btn{display:inline-block;background:#F7C600;color:#0B0E1A;text-decoration:none;font:800 18px 'Barlow Condensed',sans-serif;text-transform:uppercase;padding:14px 24px}
+.article-body table{width:100%;border-collapse:collapse}
+.article-body .chk .mk,.article-body .vs .mk,.article-body .fix .mk{color:#fff;display:inline-grid;margin:0;font-size:15px;line-height:1}
+.article-body .chk li>div>span{color:#6B7280}
+.article-body .pf{max-width:100%;overflow:hidden}
+@media (max-width:720px){.article-body .pf table{display:block;overflow-x:auto;font-size:14px}.article-body .ft.center th,.article-body .ft.center td{padding:10px 6px}}
+@media (max-width:720px){.article-body .nav nav{display:none}
+.article-body .post{font-size:18px}
+.article-body .toc ol{columns:1}
+.article-body .vs,.article-body .tri,.article-body .big3,.article-body .split,.article-body .secs,.article-body .ceil,.article-body .chk.c2{grid-template-columns:1fr}
+.article-body .pf{padding:18px}
+.article-body .map .row{grid-template-columns:1fr;gap:4px}
+.article-body .map i{transform:rotate(90deg)}
+.article-body .gridwrap{grid-template-columns:1fr}
+.article-body .grid{grid-template-columns:repeat(7,1fr)}
+.article-body .grid span{height:auto;aspect-ratio:1}
+.article-body .tl .tlh,.article-body .tl .tlr{grid-template-columns:86px 1fr}
+.article-body .tl .tlh{grid-template-columns:86px repeat(6,1fr)}
+.article-body .serp .z{grid-template-columns:32px 1fr}
+.article-body .serp .z span{grid-column:2}
+.article-body .bands>div{flex-direction:column;align-items:flex-start}
+.article-body .bands span{text-align:left}
+.article-body .post table{display:block;overflow-x:auto}}
+
+.article-body .toc summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:#0B0E1A;min-height:44px}
+.article-body .toc summary::-webkit-details-marker{display:none}
+.article-body .toc summary::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid #0B0E1A;border-bottom:2px solid #0B0E1A;transform:rotate(45deg);transition:transform .2s}
+.article-body .toc details[open] summary::after{transform:rotate(-135deg)}
+.article-body .toc .toc-n{font-family:Figtree,sans-serif;font-weight:600;font-size:13px;letter-spacing:0;text-transform:none;color:#6B7280}
+.article-body .toc details[open] ol{margin-top:6px}
+
+.article-body .shotfig{padding:14px}.article-body .shotfig img{margin:0;border:1px solid #ECE7DB;border-radius:6px;width:100%;height:auto;display:block}
+.article-body .chips{display:flex;flex-wrap:wrap;gap:10px}.article-body .chips span{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid #ECE7DB;border-radius:999px;padding:10px 16px;font-weight:700;font-size:16px;color:#6B7280}
+.article-body .chips span.on{border-color:#15803D;color:#0B0E1A;background:#F0FAF3}.article-body .chips .mk{width:22px;height:22px;font-size:12px;color:#fff;display:inline-grid}
+.article-body .flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px}.article-body .flow>i{display:none}.article-body .ft.tpl td{font-size:15px;padding:10px 8px}.article-body .ft.tpl td:first-child{white-space:nowrap}.article-body .tall img{max-width:480px;margin:0 auto}
+@media (max-width:720px){.article-body .flow{grid-template-columns:1fr 1fr !important}}
+.article-body .secs{grid-template-columns:1fr 1fr 1fr !important}.article-body .secs li{grid-template-columns:30px 1fr !important;align-items:center}.article-body .secs em{grid-row:auto !important;font-size:22px}
+@media (max-width:720px){.article-body .secs{grid-template-columns:1fr 1fr !important}}
+
+.article-body .gq+.gq{margin-top:10px}
+.article-body .deckwrap{position:relative;width:100%;aspect-ratio:16/9;border-radius:6px;overflow:hidden;border:1px solid #ECE7DB;background:#0B0E1A}.article-body .deckwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+</style>
+<style>.article-body .answer-first{border-left:3px solid #F7C600;padding:6px 0 6px 16px;margin:24px 0}</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -296,118 +494,163 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div><div class="author-name"><a href="/author/ryan/" style="text-decoration:none;color:inherit;">Ryan Stewart</a></div><div class="author-title">Founder, The Blueprint Training</div></div>
 </div>
 <div class="article-meta-divider"></div>
-<div class="article-meta-item"><strong>Published:</strong> Jul 18, 2023</div><div class="article-meta-divider"></div><div class="article-meta-item"><strong>Last updated:</strong> May 2026</div>
+<div class="article-meta-item"><strong>Published:</strong> Jul 18, 2023</div><div class="article-meta-divider"></div><div class="article-meta-item"><strong>Updated:</strong> Dec 17, 2026</div><div class="article-meta-divider"></div><div class="article-meta-item"><strong>Read:</strong> 10 min</div>
 </div>
 </div>
 </section>
 
 <div class="article-content">
 <article class="article-body">
-<p>Project management is the unsexy skill that separates agencies that scale from agencies that stall. It has nothing to do with the latest SEO tactics or growth hacks. It's about staying organized and accountable for what needs to get done across dozens of client campaigns simultaneously.</p>
+<p>SEO campaigns don't fail because of bad tactics. They fail because the work doesn't get done.</p>
+<p>The audit gets delivered and nothing on the site changes. The content plan sits in a doc. The client asks what you did this month and you scramble.</p>
+<p><strong>Project management used to need a full-time person. Now the person doing the work manages the project,</strong> because the work happens in Claude and Claude updates the plan when it's done.</p>
+<p>Here's exactly how we run SEO projects for every client at WEBRIS, inside Agency OS, with Claude doing most of the work.</p>
+<p class="answer-first"><strong>What is SEO project management?</strong> SEO project management is how an agency plans, assigns and tracks the work in an SEO campaign: onboarding, technical fixes, local SEO, content, links and reporting. Each client gets a project plan built from one SEO template, split into sprints, tasks and subtasks with owners and due dates. With AI, the plan builds itself from what the client bought, audit findings become tasks automatically, and the plan updates as the work gets done.</p>
+<p><strong>Here's the short version:</strong></p>
+<ul>
+<li><strong>One SEO plan template.</strong> Every client starts from it, with real dates added.</li>
+<li><strong>Six sprints:</strong> onboarding, website, local, content, links and reporting.</li>
+<li><strong>Claude builds each client's plan from the deal</strong> and cuts anything they didn't pay for.</li>
+<li><strong>Audits turn into tasks.</strong> Approved technical and local SEO findings go straight onto the plan.</li>
+<li><strong>Claude does the work in a chat, then ticks it off.</strong> Nobody updates the plan by hand.</li>
+<li><strong>One Today page</strong> shows every SEO task across every client.</li>
+</ul>
+<nav class="toc"><details><summary>In this guide <span class="toc-n">9 sections</span></summary><ol><li><a href="#start-with-one-seo-plan-template">Start With One SEO Plan Template</a></li><li><a href="#the-6-sprints-of-an-seo-campaign">The 6 Sprints of an SEO Campaign</a></li><li><a href="#claude-builds-the-plan-from-the-deal">Claude Builds the Plan From the Deal</a></li><li><a href="#audits-turn-into-tasks-automatically">Audits Turn Into Tasks Automatically</a></li><li><a href="#claude-does-the-work-then-updates-the-plan">Claude Does the Work, Then Updates the Plan</a></li><li><a href="#content-and-links-get-their-own-boards">Content and Links Get Their Own Boards</a></li><li><a href="#run-every-seo-client-from-the-today-page">Run Every SEO Client From the Today Page</a></li><li><a href="#the-client-sees-the-same-plan">The Client Sees the Same Plan</a></li><li><a href="#seo-project-management-faqs">SEO Project Management FAQs</a></li></ol></details></nav><hr>
 
-<p>At WEBRIS, we manage 100+ active SEO clients. That's only possible because we built a project management system that turns complex SEO campaigns into repeatable, trackable workflows. Without that system, we'd have collapsed under the weight of our own growth years ago.</p>
+<h2 id="start-with-one-seo-plan-template">Start With One SEO Plan Template</h2>
+<p><strong>Every SEO client runs from the same plan template.</strong> It's your SEO process, written down once.</p>
+<div markdown="0"><figure class="pf shotfig"><img src="/assets/blog/project-management-seo/agency-os-seo-plan-template.webp" alt="The SEO plan template in Agency OS: tasks like analytics and reporting setup, foundational sprint, local SEO setup, content production and link building, each with start and due day offsets, subtask counts and monthly repeats" loading="lazy"><figcaption>The SEO plan template. Every new client starts from a copy, with real dates added.<span class="src">Source: Agency OS, Settings, Project Plans</span></figcaption></figure></div>
 
-<p>Here's the complete framework for how we manage SEO projects at scale.</p>
+<p>In Agency OS, it lives in Settings › Project Plans. The SEO template has every task we do for an SEO client, each with:</p>
+<ul>
+<li><strong>A start day and a due day,</strong> counted from the client's start date. The template has no calendar dates until it's applied.</li>
+<li><strong>Subtasks,</strong> the steps inside each task. When every subtask is done, the task closes.</li>
+<li><strong>An owner.</strong></li>
+<li><strong>A repeat,</strong> for monthly work like content, links and the report.</li>
+</ul>
+<p>On a client's Tasks page, Add Template Plan drops the whole SEO plan in with real dates. Or tell Claude: "Add the SEO plan to this client starting Monday."</p>
+<p><strong>Change how you deliver SEO, change the template.</strong> Every new client after that gets your new version. Here's how to <a href="https://theblueprint.training/how-to-productize-services/">productize your services</a> before you build it.</p>
+<hr>
 
-<h2>Start with process, not tools</h2>
+<h2 id="the-6-sprints-of-an-seo-campaign">The 6 Sprints of an SEO Campaign</h2>
+<p><strong>The SEO plan runs on six sprints.</strong> Onboarding is Sprint 1, and the rest of the year runs from the roadmap it produces.</p>
+<div markdown="0"><figure class="pf"><table class="ft tpl"><thead><tr><th>Sprint</th><th>When</th><th>Claude does</th><th>A person does</th></tr></thead><tbody><tr><td><b>1. Onboarding</b></td><td>Days 0 to 14</td><td>Client setup, project plan, reporting setup, data connections, baseline</td><td>Kickoff call</td></tr><tr><td><b>2. Website</b></td><td>Days 14 to 30</td><td>Technical audit and fixes, content audit, content roadmap, analytics setup</td><td>Roadmap review call</td></tr><tr><td><b>3. Local</b></td><td>Days 30 to 60</td><td>Google Business Profile, citations, weekly GBP posts</td><td>Review system with the client</td></tr><tr><td><b>4. Content</b></td><td>Month 2 onward, monthly</td><td>Content writing, media, publishing</td><td>Content review</td></tr><tr><td><b>5. Links</b></td><td>Month 2 onward, monthly</td><td>Target pages, link execution</td><td>Building relationships for links</td></tr><tr><td><b>6. Reporting</b></td><td>Every month</td><td>Monthly report, weekly internal review</td><td>Monthly call</td></tr></tbody></table><figcaption>The six sprints in the SEO plan template. Sprints 4 to 6 repeat every month.<span class="src">Source: The Blueprint Training SEO plan template</span></figcaption></figure></div>
 
-<p>Tools like Asana, Monday, ClickUp, and Notion are great, but they're project management tools -- not solutions. The tool doesn't matter until you have a process. We've seen agencies switch between five different tools in a year looking for the "right one" when the real problem is they never defined their process.</p>
+<p>Sprints 4 to 6 repeat every month for as long as the client stays. Recurring work, like the monthly report and weekly Google Business Profile posts, repeats on its own once the plan is on.</p>
+<p>Look at the "a person does it" column. <strong>That's the whole human job in an SEO campaign:</strong> the kickoff, the review system, content review, building relationships for links and the client calls. Claude does the rest from Agency OS and ticks it off as it goes.</p>
+<hr>
 
-<p>A solid process does four things for your agency. First, it gives you a roadmap. SEO campaigns have dozens of moving pieces and everything feels urgent. A process tells you what to do and when to do it, so you're not reinventing the wheel with every client. Second, it's adaptable. No two campaigns are identical, but having a baseline template means you're customizing an existing plan rather than building from scratch. Third, it exposes gaps. When your process says "build 10 local links this month" and you don't know how to do that, you've identified exactly where you need to hire or train. Fourth, it saves money. With documented processes, you can hire less experienced people at lower cost and train them to follow the system instead of hiring expensive senior SEOs for every role.</p>
+<h2 id="claude-builds-the-plan-from-the-deal">Claude Builds the Plan From the Deal</h2>
+<p><strong>The plan goes on at the end of onboarding, built from what the client actually bought.</strong> Nobody builds it by hand.</p>
+<div markdown="0"><figure class="pf shotfig"><img src="/assets/blog/project-management-seo/agency-os-onboard-client-workflow.webp" alt="The Onboard a new client workflow in the Agency OS Library, with Open in Claude and Copy prompt buttons, what you get, and the connectors it needs" loading="lazy"><figcaption>Onboarding runs from one workflow. Its last step puts the SEO plan on.<span class="src">Source: Agency OS Library</span></figcaption></figure></div>
 
-<svg viewBox="0 0 780 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;margin:32px 0;font-family:'Figtree',sans-serif;">
-<rect width="780" height="260" fill="#F7F8FA" rx="4"/>
-<text x="390" y="28" text-anchor="middle" font-family="'Barlow Condensed',sans-serif" font-weight="700" font-size="14" fill="#6B7280" letter-spacing="0.1em">THE 3-LAYER PROCESS ARCHITECTURE</text>
-<rect x="30" y="55" width="230" height="180" rx="4" fill="#D1FAE5" stroke="#059669" stroke-width="1.5"/>
-<text x="145" y="82" text-anchor="middle" font-family="'Barlow Condensed',sans-serif" font-weight="700" font-size="15" fill="#059669">LAYER 1: FRAMEWORK</text>
-<text x="145" y="108" text-anchor="middle" font-size="12" fill="#374151">The high-level phases of</text>
-<text x="145" y="126" text-anchor="middle" font-size="12" fill="#374151">an SEO campaign</text>
-<text x="145" y="155" text-anchor="middle" font-size="11" fill="#374151">Technical Audit</text>
-<text x="145" y="173" text-anchor="middle" font-size="11" fill="#374151">Content Strategy</text>
-<text x="145" y="191" text-anchor="middle" font-size="11" fill="#374151">Link Building</text>
-<text x="145" y="209" text-anchor="middle" font-size="11" fill="#374151">Ongoing Optimization</text>
-<text x="268" y="145" font-size="18" fill="#6B7280">&#8594;</text>
-<rect x="275" y="55" width="230" height="180" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
-<text x="390" y="82" text-anchor="middle" font-family="'Barlow Condensed',sans-serif" font-weight="700" font-size="15" fill="#D97706">LAYER 2: PROCESSES</text>
-<text x="390" y="108" text-anchor="middle" font-size="12" fill="#374151">Step-by-step checklists</text>
-<text x="390" y="126" text-anchor="middle" font-size="12" fill="#374151">for each phase</text>
-<text x="390" y="155" text-anchor="middle" font-size="11" fill="#374151">Crawl site, check indexation,</text>
-<text x="390" y="173" text-anchor="middle" font-size="11" fill="#374151">review schema, test speed,</text>
-<text x="390" y="191" text-anchor="middle" font-size="11" fill="#374151">audit redirects, check</text>
-<text x="390" y="209" text-anchor="middle" font-size="11" fill="#374151">canonicals, etc.</text>
-<text x="513" y="145" font-size="18" fill="#6B7280">&#8594;</text>
-<rect x="520" y="55" width="230" height="180" rx="4" fill="#1E3A5F"/>
-<text x="635" y="82" text-anchor="middle" font-family="'Barlow Condensed',sans-serif" font-weight="700" font-size="15" fill="#F7C600">LAYER 3: SUB-PROCESSES</text>
-<text x="635" y="108" text-anchor="middle" font-size="12" fill="#C8CEDF">Detailed SOPs with</text>
-<text x="635" y="126" text-anchor="middle" font-size="12" fill="#C8CEDF">screenshots + videos</text>
-<text x="635" y="155" text-anchor="middle" font-size="11" fill="#C8CEDF">Open crawl in Excel,</text>
-<text x="635" y="173" text-anchor="middle" font-size="11" fill="#C8CEDF">filter status codes,</text>
-<text x="635" y="191" text-anchor="middle" font-size="11" fill="#C8CEDF">check redirect chains,</text>
-<text x="635" y="209" text-anchor="middle" font-size="11" fill="#C8CEDF">document findings...</text>
-</svg>
+<p>Onboarding runs from one workflow in the Agency OS Library. Type the client's name and Claude works through the steps: creates the client, sets up the folders and the client portal, writes the welcome email, connects Search Console and Analytics, and captures the baseline.</p>
+<p><strong>The last step applies the SEO plan.</strong> Claude reads the deal and the proposal, applies the template from the client's start date and cuts anything that isn't in their scope. Then it shows you the first 30 days before the client sees anything.</p>
+<p>Here's the prompt we use:</p>
+<p><code>Build the project plan for this client with my Agency OS connector.
+CLIENT: &lt;the client, as it is in Agency OS&gt;
+Read what they bought from the deal and the proposal. Apply my plan
+template for each service they bought, starting from their start date.
+Remove any task that is not in their scope and tell me what you removed.
+Set owners from my team. Then show me the first 30 days: what is due,
+who owns it and what you will do yourself. Change nothing else until I say so.</code></p>
+<p>Two rules keep the plan honest:</p>
+<ul>
+<li><strong>Only what they paid for.</strong> If the proposal says 2 blog posts a month, the plan says 2, not 4. Anything else is scope creep.</li>
+<li><strong>Dates move with reality.</strong> If website access is late, tell Claude "push the website sprint two weeks" and it moves every date after it.</li>
+</ul>
+<p>Here's the full <a href="https://theblueprint.training/client-onboarding-process/">client onboarding process</a>.</p>
+<hr>
 
-<p>The three layers work together. The framework gives you the big picture. The processes give you the checklists. The sub-processes give you the training materials. When all three are documented, anyone on your team can execute any part of a campaign by following the documentation.</p>
+<h2 id="audits-turn-into-tasks-automatically">Audits Turn Into Tasks Automatically</h2>
+<p><strong>The biggest gap in SEO project management is between the audit and the fix.</strong> The audit gets delivered and nothing changes on the site.</p>
+<p>So in Agency OS, the audits feed the plan directly. You approve the findings, and each one becomes a subtask with its pages attached.</p>
+<h3>Technical SEO Findings</h3>
+<p><strong>Every technical finding you keep becomes a subtask on the client's plan.</strong> Nothing reaches the plan or the client until you've decided it.</p>
+<div markdown="0"><figure class="pf shotfig"><img src="/assets/blog/project-management-seo/agency-os-technical-audit-to-plan.webp" alt="The end of an Agency OS technical analysis: a finding about pages losing traffic with a technical problem, 19 of 19 findings reviewed, and buttons to share with the client and build the project plan" loading="lazy"><figcaption>Every finding decided, then one click puts the kept ones on the plan.<span class="src">Source: Agency OS technical analysis, theblueprint.training</span></figcaption></figure></div>
 
-<h2>The task-deliverable-action system</h2>
+<p>The technical analysis checks what's stopping the site from being crawled and indexed: redirects, canonicals, noindex tags, sitemaps, robots.txt, orphan pages and pages that dropped to zero.</p>
+<p>You approve, edit or reject every finding. Then two buttons:</p>
+<ul>
+<li><strong>Share with the client.</strong> The report only shows the findings you kept.</li>
+<li><strong>Build the project plan.</strong> The kept findings go on as one task, Technical Analysis Results, with a subtask for each finding and its pages.</li>
+</ul>
+<p>Run it again next month and it updates the same task instead of adding a duplicate. Here's the full <a href="https://theblueprint.training/technical-seo-audit/">technical SEO audit</a> process.</p>
+<h3>Local SEO Findings</h3>
+<p><strong>Local SEO works the same way: approve the findings, review the plan, send it.</strong></p>
+<div markdown="0"><figure class="pf shotfig"><img src="/assets/blog/project-management-seo/agency-os-local-seo-results.webp" alt="Agency OS local SEO results for WEBRIS: 96% of map grid points in the top 3, 80 reviews at 4.9 stars, and Google Business Profile impressions, calls, website clicks and direction requests for the last 30 days" loading="lazy"><figcaption>The local SEO run. Approved findings become the Local SEO actions task.<span class="src">Source: Agency OS local SEO, WEBRIS</span></figcaption></figure></div>
 
-<p>Every SEO campaign runs through what we call the task-deliverable-action method. This is the system that ensures nothing falls through the cracks.</p>
+<p>The local SEO run checks each location's Google Business Profile, map rankings, reviews and competitors. Claude walks you through every recommendation, then you approve or reject each one in Agency OS.</p>
+<p>Press Review the plan and you get one task, Local SEO actions, with a subtask per approved finding. Citations get their own task, with one order per location spread across the months the retainer can cover.</p>
+<p>Here's the full <a href="https://theblueprint.training/local-seo-process/">local SEO process</a>.</p>
+<hr>
 
-<p>Tasks are the individual items that need to be completed -- the actual work. Finding primary and secondary keywords, analyzing top-ranking pages, pulling backlink data. These are tracked with owners, start dates, and deadlines.</p>
+<h2 id="claude-does-the-work-then-updates-the-plan">Claude Does the Work, Then Updates the Plan</h2>
+<p><strong>When Claude does a task in a chat, it ticks it off the plan in Agency OS.</strong> Nobody updates the plan by hand.</p>
+<div markdown="0"><figure class="pf shotfig"><img src="/assets/blog/project-management-seo/agency-os-task-detail.webp" alt="An open task in Agency OS with the assignee, due date, repeat setting, a copy prompt for AI button, a description and a field for the finished deliverable link" loading="lazy" style="max-width:520px;display:block;margin:0 auto"><figcaption>A task with its owner, due date and a field for the finished deliverable.<span class="src">Source: Agency OS</span></figcaption></figure></div>
 
-<p>Deliverables are the tangible outputs that result from completed tasks. A keyword research document, a <a href="/technical-seo-audit/">technical audit</a> report, a content brief. These are the things that get reviewed internally and shared with clients. The distinction matters: adding keywords to a rank tracker is a task, not a deliverable. The monthly ranking report that uses that data is the deliverable.</p>
+<p>Every task has a Copy prompt for AI button that hands it to Claude, plus a field for the finished deliverable. When the work creates more work, Claude adds it under the task that found it.</p>
+<p>Here's what that looks like on a real SEO client:</p>
+<blockquote>
+<p><strong>Claude:</strong> The technical audit is done. Three things need fixing before we build new pages: 22 service pages point their canonical tag at the home page, the hero images on the location pages are over 2 MB each, and 12 old blog posts have no internal links pointing to them.</p>
+<p><strong>You:</strong> Add this to the project plan.</p>
+<p><strong>Claude:</strong> Done. Marked the technical audit complete and linked the audit doc. Added three subtasks under it: fix the canonical tags, compress the location page images and link the 12 orphan posts. All due Friday.</p>
+</blockquote>
+<p><strong>One line updates the plan.</strong> "Add this to the project plan" or "Update the project plan accordingly" both work.</p>
+<p>Fixing works the same way for every finding: Claude explains what's wrong, proposes the change, you approve it, Claude makes it and checks it, and the subtask closes. <strong>Claude never changes a client's site without your yes.</strong></p>
+<hr>
 
-<p>Actions are the implementation steps that follow a completed deliverable. After a technical audit is delivered, someone needs to actually fix the redirect chains, update the canonical tags, and submit the updated sitemap. These action items need to be tracked separately or they'll get lost.</p>
+<h2 id="content-and-links-get-their-own-boards">Content and Links Get Their Own Boards</h2>
+<p><strong>Sprints 4 and 5 produce a lot of small pieces.</strong> Blog posts and links pile up fast, so each gets its own board inside the client's plan.</p>
+<div markdown="0"><figure class="pf shotfig"><img src="/assets/blog/project-management-seo/agency-os-content-board.webp" alt="Agency OS content board with columns for topics, approved, creation in progress, editing in progress and ready for review, each card tagged with its format and channel" loading="lazy"><figcaption>Content moves left to right until it is live.<span class="src">Source: Agency OS content board</span></figcaption></figure></div>
 
-<p>The flow is always: tasks roll up into deliverables, deliverables generate actions, actions get assigned and tracked until complete. When this system is working, you always know exactly where every client campaign stands.</p>
+<p><strong>Content moves left to right:</strong> topics, approved, creation in progress, editing in progress, ready for review, then published. Each card shows its format, like a blog post or short video, and where it runs.</p>
+<p>From Claude: "Write the next post on the content board and move it to Ready for review."</p>
+<p><strong>Links get a ledger.</strong> Every link you build or buy: status, date, type, the site, what it cost, the live article, the page it points to and the anchor text.</p>
+<div markdown="0"><figure class="pf shotfig"><img src="/assets/blog/project-management-seo/agency-os-links-tracker.webp" alt="Agency OS link tracker showing total links, live links, last date and total cost above a table with status, date, type, domain, cost, live article URL, target page and anchor" loading="lazy"><figcaption>The link ledger: what you built, where it points and what it cost.<span class="src">Source: Agency OS links tracker</span></figcaption></figure></div>
 
-<h2>Building templated project plans</h2>
+<p>Totals sit at the top: how many links, how many are live and what they cost. That answers the question every SEO client eventually asks: "What did we get for the link budget?"</p>
+<hr>
 
-<p>We use templated project plans for every new client engagement. The template includes every deliverable and task for a standard 6-month SEO campaign, pre-loaded with default timelines and assignments.</p>
-<p>The full walkthrough, with the plan templates and the prompts we run them from, is in <a href="/agency-project-management/">the agency project management training</a>.</p>
+<h2 id="run-every-seo-client-from-the-today-page">Run Every SEO Client From the Today Page</h2>
+<p><strong>Someone has to look at the plan every day. Now that someone is mostly Claude.</strong> You still start your day on one screen.</p>
+<div markdown="0"><figure class="pf shotfig"><img src="/assets/blog/project-management-seo/agency-os-today-board.webp" alt="Agency OS Today page showing items that need review, items waiting on clients, and a list of overdue, today and this week tasks across all clients with priority, due date, status and type, client names blurred" loading="lazy"><figcaption>One view of every task across every client. Client names blurred.<span class="src">Source: Agency OS Today page</span></figcaption></figure></div>
 
-<p>Having a template doesn't mean every client gets the same thing. It means you start with a complete plan and customize it based on what you learn during discovery. If the client's site has no technical issues, push the technical audit back and front-load content work. If their backlink profile is weak compared to competitors, move link building up in priority. It's always easier to modify an existing plan than build one from scratch.</p>
+<p>The Today page pulls every task due across every client into one list, so you never open client plans one by one. At the top: what needs your review, and what's waiting on clients.</p>
+<div markdown="0"><figure class="pf"><table class="ft tpl"><thead><tr><th>When</th><th>What you check</th><th>Where</th></tr></thead><tbody><tr><td><b>Every morning</b></td><td>What's due today, what's overdue, what needs your review</td><td>Today page</td></tr><tr><td><b>Monday</b></td><td>This week’s work across every client, owners, anything slipping</td><td>Today page, team view</td></tr><tr><td><b>Friday</b></td><td>What got done, what moved, what the client needs to hear</td><td>Today page, then each client's plan</td></tr><tr><td><b>Monthly</b></td><td>Report and call. Re-plan the next month from what you learned</td><td>The client's plan</td></tr></tbody></table><figcaption>The SEO project management rhythm.<span class="src">Source: The Blueprint Training, agency project management</span></figcaption></figure></div>
 
-<p>The template should cover all the core phases of your service: technical audit and fixes, keyword research and content strategy, on-page optimization, content creation, link building, <a href="/local-seo-process/">local SEO</a> (if applicable), and ongoing reporting and optimization. Each phase has its own set of deliverables, tasks, and timelines.</p>
+<p>When you're already in Claude, ask for the short version:</p>
+<p><code>Check my Today board in Agency OS and tell me what's up. What's overdue,
+what's due today, and what's waiting on my review. Start with the one
+thing I should do first. Change nothing without asking me.</code></p>
+<hr>
 
-<h2>The agency structure that scales</h2>
+<h2 id="the-client-sees-the-same-plan">The Client Sees the Same Plan</h2>
+<p><strong>Turn on the client portal and the project plan becomes your client update.</strong> No status emails.</p>
+<div markdown="0"><figure class="pf shotfig"><img src="/assets/blog/project-management-seo/agency-os-client-portal.webp" alt="An Agency OS client portal showing the access list the client needs to grant: Google Tag Manager, Meta Business Suite and the CRM, each with a status, directions and a how-to video" loading="lazy"><figcaption>The client portal: the plan, plus the access list the client fills in.<span class="src">Source: Agency OS client portal (sample client)</span></figcaption></figure></div>
 
-<p>The traditional agency model assigns a dedicated team to each client account -- an account manager, a project manager, and a few specialists. This works for large agencies with $20,000+ retainers, but it's unsustainable for small and mid-size agencies. When you lose a client, you lose the team's reason to exist.</p>
+<p>The client sees the same SEO plan you do: what's done, what's in progress and what's next. Their portal also holds the access list they need to complete at the start.</p>
+<p><strong>Access is what breaks most SEO onboarding.</strong> Everything waits on Search Console, Analytics and the website login. The portal shows the client exactly what's missing, and the kickoff call closes it out.</p>
+<p>Then the monthly <a href="https://theblueprint.training/seo-report/">SEO report</a> and call show the results the plan produced.</p>
+<p>Want the full walkthrough for every service, not just SEO? Here's the <a href="https://theblueprint.training/agency-project-management/">agency project management training</a>.</p>
+<hr>
 
-<p>The model that actually scales is hyperspecialization. Instead of having generalist SEOs who do everything for a few clients, you have specialists who do one thing really well across all clients.</p>
+<h2 id="seo-project-management-faqs">SEO Project Management FAQs</h2>
+<p><strong>What is SEO project management?</strong>
+SEO project management is how an agency plans, assigns and tracks the work in an SEO campaign. Each client gets a project plan built from one SEO template, split into sprints, tasks and subtasks with owners and due dates.</p>
+<p><strong>What are the phases of an SEO project?</strong>
+Six sprints: onboarding (days 0 to 14), website and technical (days 14 to 30) and local (days 30 to 60), then content, links and reporting, which repeat every month.</p>
+<p><strong>How do you turn an SEO audit into a project plan?</strong>
+Approve or reject each finding, then send the kept ones to the plan. In Agency OS, technical findings become one task with a subtask per finding, and local SEO findings become one Local SEO actions task.</p>
+<p><strong>Can AI manage SEO projects?</strong>
+Yes, for most of the work. Claude builds the plan from the deal, does the tasks in a chat and updates the plan when they're done. A person runs the kickoff, approves every change and owns the client relationship.</p>
+<p><strong>Do you need a separate project management tool for SEO?</strong>
+No. Agency OS includes tasks, subtasks, owners, dates, repeats, content and link boards, a client portal and a daily view, all connected to Claude.</p>
+<hr>
 
-<svg viewBox="0 0 780 240" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;margin:32px 0;font-family:'Figtree',sans-serif;">
-<rect width="780" height="240" fill="#F7F8FA" rx="4"/>
-<text x="390" y="28" text-anchor="middle" font-family="'Barlow Condensed',sans-serif" font-weight="700" font-size="14" fill="#6B7280" letter-spacing="0.1em">TRADITIONAL vs HYPERSPECIALIZED AGENCY MODEL</text>
-<rect x="30" y="50" width="350" height="170" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
-<text x="205" y="75" text-anchor="middle" font-family="'Barlow Condensed',sans-serif" font-weight="700" font-size="14" fill="#DC2626">TRADITIONAL: TEAM PER CLIENT</text>
-<text x="205" y="100" text-anchor="middle" font-size="12" fill="#374151">Account Mgr + PM + Specialists</text>
-<text x="205" y="120" text-anchor="middle" font-size="12" fill="#374151">assigned to each account</text>
-<text x="205" y="148" text-anchor="middle" font-size="11" fill="#DC2626" font-weight="600">Problem: Lose a client, lose a team</text>
-<text x="205" y="168" text-anchor="middle" font-size="11" fill="#DC2626" font-weight="600">Problem: Can't leverage top talent</text>
-<text x="205" y="188" text-anchor="middle" font-size="11" fill="#DC2626" font-weight="600">Problem: Hiring scales linearly</text>
-<text x="205" y="208" text-anchor="middle" font-size="11" fill="#DC2626" font-weight="600">Problem: Low margins at small scale</text>
-<rect x="400" y="50" width="350" height="170" rx="4" fill="#D1FAE5" stroke="#059669" stroke-width="1.5"/>
-<text x="575" y="75" text-anchor="middle" font-family="'Barlow Condensed',sans-serif" font-weight="700" font-size="14" fill="#059669">HYPERSPECIALIZED: SKILL PER ROLE</text>
-<text x="575" y="100" text-anchor="middle" font-size="12" fill="#374151">Specialists own one skill type</text>
-<text x="575" y="120" text-anchor="middle" font-size="12" fill="#374151">across ALL client accounts</text>
-<text x="575" y="148" text-anchor="middle" font-size="11" fill="#059669" font-weight="600">Benefit: Losing a client is painless</text>
-<text x="575" y="168" text-anchor="middle" font-size="11" fill="#059669" font-weight="600">Benefit: Top talent serves all clients</text>
-<text x="575" y="188" text-anchor="middle" font-size="11" fill="#059669" font-weight="600">Benefit: Train once, deploy everywhere</text>
-<text x="575" y="208" text-anchor="middle" font-size="11" fill="#059669" font-weight="600">Benefit: Higher margins at any scale</text>
-</svg>
-
-<p>Our structure at WEBRIS uses directors for each discipline (technical SEO, content, links), strategists who manage the day-to-day workflow across client accounts, analysts who ensure quality across deliverables, and specialized operators who execute specific tasks at volume. The operators are often offshore team members at $5-15/hour who are trained on one specific sub-process and execute it at a high level because that's all they do.</p>
-
-<p>The beauty of this model is that it gets more efficient as you grow. Adding a new client doesn't require hiring a new team -- you're just adding volume to existing specialists who already know the process. Your keyword research specialist handles keyword research for 20 clients instead of 15. Your link builders add another campaign to their pipeline. The marginal cost of each new client drops significantly.</p>
-
-<h2>AI's role in SEO project management in 2026</h2>
-
-<p>AI has changed the project management equation significantly. Tasks that used to take hours -- writing content briefs, drafting client reports, generating GBP posts, creating initial keyword maps -- can now be done in minutes with AI assistance. This means your team can handle more clients at the same quality level, or deliver higher quality work at the same client volume.</p>
-
-<p>At The Blueprint Training, we've built AI agents directly into our agency workflow. AI handles first drafts of deliverables, automates reporting, and assists with quality checks. Human strategists still review everything and make the strategic decisions, but the execution layer is dramatically faster.</p>
-
-<p>The agencies that will win in 2026 and beyond are the ones that combine strong project management processes with AI acceleration. The process tells you what needs to get done and when. AI helps your team do it faster and more consistently. That combination is how you scale to 100+ clients without proportionally scaling your headcount.</p>
-
+<section class="post-cta"><h2 id="run-every-seo-client-on-one-system">Run Every SEO Client on One System</h2>
+<p>Blueprint members get the SEO plan template, the prompts, the bootcamp training and Agency OS to run every client with Claude.</p>
+<a class="btn" href="https://theblueprint.training/sign-up">Join The Blueprint Training →</a></section>
 </article>
 <aside class="article-side">
   <div class="os-promo">
