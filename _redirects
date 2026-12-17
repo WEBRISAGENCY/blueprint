@@ -52,7 +52,7 @@
 /scale/                                                 https://theblueprint.training                                          301
 /tpt/                                                   https://trafficprojection.com/                                              301
 /the-seo-blueprint-book/                                https://theblueprint.training                                          301
-/seo-project-management/                                https://theblueprint.training                                          301
+/seo-project-management/                                /agency-project-management/  301
 /produductize-seo/                                      https://theblueprint.training                                          301
 /sprints/                                               https://theblueprint.training                                          301
 /trainings/agency-sales-masterclass/                    https://theblueprint.training                                          301
@@ -94,7 +94,7 @@
 /events/kyle-roof/                                      https://theblueprint.training                                          301
 /blueprint-add-on/                                      https://theblueprint.training                                          301
 /tools/                                                 https://theblueprint.training                                          301
-/tools/project-management/                              https://theblueprint.training                                          301
+/tools/project-management/                              /agency-project-management/  301
 /events/local-seo/                                      https://theblueprint.training                                          301
 /events/building-proposals/                             https://theblueprint.training                                          301
 /events/link-outreach-2020/                             https://theblueprint.training                                          301
@@ -106,7 +106,7 @@
 /slack-invite/                                          https://join.slack.com/t/theblueprinttraining/shared_invite/zt-gbwp8n7o-nAdGqAtN~MnqvvFcFROLxQ 301
 /events/how-to-optimize-internal-links-for-seo/         https://theblueprint.training                                          301
 /blueprint-training-intro/                              https://theblueprint.training                                          301
-/trainings/project-management/                          https://theblueprint.training                                          301
+/trainings/project-management/                          /agency-project-management/  301
 /trainings/website-quality-audit/                       /technical-seo-audit/                                          301
 
 # --- Blog slug change ---
