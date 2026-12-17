@@ -1,6 +1,4 @@
 # --- Dec 2026: posts folded into the session pages ---
-/project-management-seo/            /agency-project-management/   301!
-/project-management-seo             /agency-project-management/   301!
 /seo-agency-project-management/     /agency-project-management/   301!
 /seo-agency-project-management      /agency-project-management/   301!
 /how-to-run-a-website-quality-audit/   /technical-seo-audit/   301!
@@ -251,8 +249,8 @@
 /blog/moz-vs-semrush-vs-ahrefs     /moz-vs-semrush-vs-ahrefs/         301!
 /blog/niches-for-your-agency/*   /niches-for-your-agency/:splat   301!
 /blog/niches-for-your-agency     /niches-for-your-agency/         301!
-/blog/project-management-seo/*   /agency-project-management/   301!
-/blog/project-management-seo     /agency-project-management/         301!
+/blog/project-management-seo/*   /project-management-seo/   301!
+/blog/project-management-seo     /project-management-seo/         301!
 /blog/seo-agency-project-management/*   /agency-project-management/   301!
 /blog/seo-agency-project-management     /agency-project-management/         301!
 /blog/seo-competitive-analysis/*   /seo-competitive-analysis/:splat   301!
