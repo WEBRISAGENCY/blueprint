@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<title>Link Building Process: Step-by-Step Guide</title>
+<meta name="description" content="Plan and build links with Agency OS and Claude: foundation links first, then press placements from a press release, prospecting and MediaLister, worked from the client's own outreach address. Free training with prompts.">
+<link rel="canonical" href="https://theblueprint.training/link-building-process/">
+<meta property="og:title" content="Link Building Process: Step-by-Step Guide">
+<meta property="og:description" content="Plan and build links with Agency OS and Claude: foundation links first, then press placements from a press release, prospecting and MediaLister, worked from the client's own outreach address. Free training with prompts.">
+<meta property="og:url" content="https://theblueprint.training/link-building-process/">
+<meta property="og:type" content="article">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+/* Layout: one white document page on a light desk, Blueprint navy and blue (deliberately single light theme, same as the bootcamp landing page) */
+:root{--desk:#f8f9fa;--page:#ffffff;--ink:#202124;--head:#16213d;--text:#3c4043;--muted:#5f6368;--blue:#2868d5;--navy:#253662;--link:#1f56b8;--soft:#eaf1fc;--rule:#e8eaed;--cell:#d9d9d9;--zebra:#f7f9fc;
+--f-body:"Inter",-apple-system,BlinkMacSystemFont,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+.lp-root{background:var(--desk);color:var(--ink);font-family:var(--f-body);line-height:1.7;-webkit-font-smoothing:antialiased;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.page{max-width:816px;margin:24px auto 40px;padding:72px 96px 80px;background:var(--page);box-shadow:0 1px 3px rgba(0,0,0,.12),0 1px 2px rgba(0,0,0,.08);border-radius:2px}
+.doc-header{padding-bottom:27px;margin-bottom:36px;border-bottom:2px solid var(--blue)}
+.brand-row{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.brand svg{display:block;height:48px;width:auto;max-width:100%}
+.doc-meta{font-size:12px;line-height:1.65;color:var(--muted);text-align:right;margin:0}
+h1{font-size:28px;font-weight:700;color:var(--head);line-height:1.3;margin:0 0 15px;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:20px;font-weight:600;color:var(--head);line-height:1.35;margin:44px 0 13px;padding-bottom:7px;border-bottom:1px solid var(--rule);text-wrap:balance}
+h3{font-size:16px;font-weight:600;color:var(--head);line-height:1.45;margin:30px 0 6px}
+h3 .n{color:var(--blue)}
+p,li{font-size:14.5px;color:var(--text)}
+p{margin:0 0 14px}
+strong{font-weight:600;color:var(--ink)}
+ul{padding-left:21px;margin:10px 0 18px}
+li{margin:0 0 6px}
+li::marker{color:var(--navy)}
+.day-meta{font-size:13px;color:var(--muted);margin:0 0 12px}
+.day-meta b{font-weight:600;color:var(--ink)}
+.group-lab{font-size:14.5px;font-weight:600;color:var(--head);margin:18px 0 6px}
+.tbl{overflow-x:auto;margin:12px 0 20px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--cell);padding:10px 13px;text-align:left;vertical-align:top;line-height:1.5;color:var(--text)}
+thead{background:var(--navy)}
+thead th{font-weight:600;font-size:13px;color:#fff}
+tbody tr:nth-child(even){background:var(--zebra)}
+tfoot td{background:var(--soft);color:var(--head);font-weight:600}
+td.min,th.min{width:64px;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.min{color:var(--link);font-weight:600}
+td.date{white-space:nowrap}
+.blocks td:nth-child(2){width:36%}
+.blocks td:nth-child(2) strong{display:block}
+.who{display:inline-block;font-size:11.5px;font-weight:600;color:var(--link);background:var(--soft);border-radius:3px;padding:0 6px;margin-top:3px}
+.note{font-size:13px;color:var(--muted)}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media(max-width:700px){.page{padding:40px 22px 48px;margin-top:16px}.doc-meta{text-align:left}h1{font-size:24px}}
+.slide{padding:8px 0 30px;border-bottom:1px solid var(--rule)}
+.slide:last-of-type{border-bottom:none}
+.slide h2{border-bottom:none;margin-top:34px;padding-bottom:0}
+.kicker{font-size:18px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin:30px 0 -2px}
+figure{margin:18px 0 8px}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:4px}
+figcaption{font-size:12.5px;color:var(--muted);margin-top:6px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pair figure{margin:0;min-width:0}
+.opens{display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0 4px}
+.opens a{font-size:12.5px;font-weight:400;color:var(--link);text-decoration:underline;text-underline-offset:2px}
+.opens a:hover{color:var(--navy)}
+.big{font-size:40px;font-weight:700;color:var(--head);line-height:1.1;margin:6px 0 2px;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.stats p{margin:0}
+@media(max-width:600px){.pair,.stats{grid-template-columns:1fr}}
+.lp-root{width:100%;min-height:100%;padding-top:1px;padding-bottom:1px;padding-left:16px;padding-right:16px;box-sizing:border-box}
+.checks{list-style:none;padding-left:0}
+.checks li{position:relative;padding-left:30px;margin-bottom:10px}
+.checks li::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border:2px solid #2868d5;border-radius:3px;background:#ffffff}
+.page>*:first-child,.page>section:first-child>*:first-child{margin-top:0}
+.agenda{list-style:none;counter-reset:ag;padding:0;margin:8px 0 0;border-top:1px solid var(--rule)}
+.agenda li{counter-increment:ag;display:flex;align-items:center;gap:16px;padding:12px 0;margin:0;border-bottom:1px solid var(--rule);font-size:15px;color:var(--ink);font-weight:500}
+.agenda li::before{content:counter(ag,decimal-leading-zero);flex:none;width:36px;height:36px;border-radius:50%;background:var(--soft);color:var(--blue);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums}
+.sub{margin:6px 0 4px;padding-left:22px}
+.fl{display:flex;align-items:stretch;gap:6px;margin:20px 0 14px}
+.fl-step{flex:1 1 0;min-width:0;background:#f7f9fc;border:1px solid #cfd6e4;border-radius:6px;padding:12px}
+.fl-step.dark{background:#16213d;border-color:#16213d}
+.fl-t{margin:0;font-size:13.5px;font-weight:700;color:#16213d;line-height:1.35}
+.fl-d{margin:4px 0 0;font-size:12px;color:#5f6368;line-height:1.4}
+.fl-step.dark .fl-t{color:#fff}.fl-step.dark .fl-d{color:#c9d2e3}
+.fl-ar{display:flex;align-items:center;color:var(--blue);font-weight:700;font-size:18px}
+.prompt{background:#f7f9fc;border:1px solid #cfd6e4;border-left:3px solid var(--blue);border-radius:6px;padding:14px 16px;font-size:13.5px;line-height:1.6;color:#202124;margin:8px 0 16px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.tree{margin:20px 0 10px}
+.tr-root{background:#16213d;color:#fff;font-weight:700;font-size:14px;text-align:center;border-radius:6px;padding:10px;max-width:300px;margin:0 auto}
+.tr-root small{display:block;font-weight:400;font-size:11.5px;color:#c9d2e3}
+.tr-line{width:2px;height:16px;background:#b8c4da;margin:0 auto}
+.tr-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;border-top:2px solid #b8c4da;padding-top:12px}
+.tr-col{display:flex;flex-direction:column;gap:6px}
+.tr-h{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);text-align:center}
+.tr-i{background:#fff;border:1px solid #cfd6e4;border-radius:6px;padding:6px;text-align:center;font-size:12.5px;font-weight:600;color:#16213d}
+.anat{margin:20px 0 10px;border:1px solid #cfd6e4;border-radius:8px;padding:14px;background:#fff;display:flex;flex-direction:column;gap:6px}
+.an-cap{margin:0 0 4px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5f6368}
+.an-b{display:flex;gap:12px;align-items:baseline;background:#f7f9fc;border:1px solid #e3e8f2;border-radius:6px;padding:9px 12px}
+.an-b b{flex:none;width:130px;font-size:13.5px;color:#16213d}
+.an-b span{font-size:13px;color:#3c4043}
+.an-b.blue{background:#eaf1fc;border-color:#b9cff3}
+.an-b.dark{background:#16213d;border-color:#16213d}.an-b.dark b{color:#fff}.an-b.dark span{color:#c9d2e3}
+.prompt{background:#FAF9F5;border:1px solid #E3DACC;border-radius:10px;padding:0;margin:10px 0 18px;overflow:hidden}
+.pr-h{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px 8px 14px;border-bottom:1px solid #E3DACC;background:#F5F0E8}
+.pr-l{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:600;color:#C15F3C;letter-spacing:.02em}
+.pr-ic{width:15px;height:15px;display:block}
+.pr-copy{font:600 12px/1 var(--f-body);color:#141413;background:#fff;border:1px solid #D1CFC5;border-radius:6px;padding:6px 10px;cursor:pointer}
+.pr-copy:hover{border-color:#D97757;color:#C15F3C}
+.pr-t{padding:14px 16px;font-size:13.5px;line-height:1.6;color:#141413;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.gap td:nth-child(3){white-space:nowrap;font-weight:600}
+.gap td.k{color:#1e7d4f}.gap td.r{color:#2868d5}.gap td.b{color:#b25d00}.gap td.c{color:#c5221f}
+.steps{padding-left:22px;margin:10px 0 16px}.steps li{margin:0 0 7px}.steps li::marker{color:var(--blue);font-weight:700}
+.prompt.gpt{background:#ffffff;border:1px solid #e5e5e5;border-radius:16px}.prompt.gpt .pr-h{background:#f9f9f9;border-bottom:1px solid #e5e5e5}.prompt.gpt .pr-l{color:#0d0d0d}.prompt.gpt .pr-copy{background:#0d0d0d;color:#ffffff;border-color:#0d0d0d;border-radius:999px}.prompt.gpt .pr-copy:hover{background:#333333;color:#ffffff;border-color:#333333}.prompt.gpt .pr-t{color:#0d0d0d;font-family:var(--f-body);font-size:14px}
+html,body{background:#e8eaee!important;margin:0}
+.ms{display:grid;grid-template-columns:260px minmax(0,816px) 220px;gap:32px;justify-content:center;align-items:start;padding:40px 24px 64px;font-family:var(--f-body)}
+.ms-side{position:sticky;top:24px;max-height:calc(100vh - 48px);overflow:auto;font-family:var(--f-body)}
+.ms-brand{display:block;margin:0 0 18px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#253662;text-decoration:none}
+.ms-brand small{display:block;font-size:11px;font-weight:500;letter-spacing:0;text-transform:none;color:#5f6368;margin-top:2px}
+.ms-h{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5f6368}
+.ms-nav{list-style:none;margin:0;padding:0}
+.ms-nav li{margin:0}
+.ms-nav a,.ms-nav span{display:flex;gap:10px;align-items:baseline;padding:7px 10px;border-radius:6px;font-size:13.5px;line-height:1.35;color:#3c4043;text-decoration:none}
+.ms-nav a:hover{background:#dde3ee;color:#16213d}
+.ms-nav .n{flex:none;width:20px;font-weight:700;color:#2868d5;font-variant-numeric:tabular-nums}
+.ms-nav .cur>a{background:#16213d;color:#fff}.ms-nav .cur>a .n{color:#9fc0f5}
+.ms-nav .soon span{color:#9aa0a6}.ms-nav .soon .n{color:#b6bcc6}
+.ms-nav .soon em{font-style:normal;font-size:11px;margin-left:auto;color:#9aa0a6}
+.ms-toc a{padding:6px 10px;border-left:2px solid #cfd6e4;border-radius:0;font-size:13px}
+.ms-toc a:hover{background:transparent;color:#16213d;border-left-color:#8fb0e8}
+.ms-toc a.on{border-left-color:#2868d5;color:#16213d;font-weight:600}
+.ms-inline-toc{display:none}
+.ms-main{min-width:0}
+.ms-main .lp-root{background:transparent!important;padding:0!important}
+.ms-main .page{max-width:816px!important;width:100%!important;margin:0 0 40px!important;padding:56px 96px 56px!important;background:#fff!important;box-shadow:0 1px 3px rgba(0,0,0,.10),0 4px 16px rgba(0,0,0,.06)!important;border-radius:4px!important;scroll-margin-top:24px}
+.ms-main .page:last-child{margin-bottom:0!important}
+.ms-pager{display:flex;justify-content:space-between;gap:12px;margin-top:32px}
+.ms-pager a{flex:1 1 0;background:#fff;border:1px solid #cfd6e4;border-radius:6px;padding:14px 16px;text-decoration:none;color:#16213d;font-size:14px;font-weight:600}
+.ms-pager a small{display:block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5f6368;margin-bottom:2px}
+.ms-pager a.next{text-align:right}
+.ms-top{display:none}
+.mx,.fl{overflow-x:auto}
+@media(max-width:1260px){.ms{grid-template-columns:260px minmax(0,816px)}.ms-right{display:none}.ms-inline-toc{display:block;margin:4px 0 0 30px}.ms-inline-toc a{font-size:12.5px;padding:5px 10px}}
+@media(max-width:900px){
+.ms{display:block;padding:0 0 40px}
+.ms-left{position:fixed;inset:0 auto 0 0;width:min(300px,86vw);max-height:none;height:100vh;background:#e8eaee;padding:20px 14px;z-index:20;transform:translateX(-105%);transition:transform .2s;box-shadow:0 0 24px rgba(0,0,0,.15)}
+body.ms-open .ms-left{transform:none}
+.ms-top{display:flex;font-family:var(--f-body);position:sticky;top:0;z-index:10;align-items:center;gap:12px;background:#16213d;color:#fff;padding:10px 14px;font-size:14px;font-weight:600}
+.ms-top button{background:#2868d5;color:#fff;border:0;border-radius:6px;padding:7px 12px;font:600 13px var(--f-body);cursor:pointer}
+.ms-main{padding:12px 10px 0}
+.ms-main .page{padding:32px 20px 40px!important;margin-bottom:20px!important}
+.pair,.bs{grid-template-columns:1fr!important}
+}
+
+.ms{grid-template-columns:minmax(0,816px)!important}
+
+.aos-bar{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:center;gap:16px;background:#16213d;color:#fff;padding:10px 16px;font-family:var(--f-body);font-size:14.5px;font-weight:600;box-shadow:0 1px 6px rgba(0,0,0,.18)}
+.aos-bar span{color:#c9d2e3;font-weight:500}
+.aos-bar a{background:#16a34a;color:#fff;text-decoration:none;border-radius:6px;padding:8px 16px;font-weight:700;white-space:nowrap}
+.aos-bar a:hover{background:#15803d}
+.ms-side{top:76px!important;max-height:calc(100vh - 100px)!important}
+.ms-main .page{scroll-margin-top:72px!important}
+@media(max-width:900px){.aos-bar{justify-content:center;font-size:13px;padding:8px 12px}.aos-bar span{display:none}.ms-top{top:52px!important}}
+
+/* Session 4 */
+.flow .fx{margin:0;line-height:1.25}
+.sp{margin:14px 0 22px;display:grid;grid-template-columns:1fr 22px 1fr 22px 1fr;grid-template-rows:auto 26px auto;align-items:stretch}
+.sp .st{border:2px solid #0b0e1a;border-radius:10px;background:#fff;padding:10px 8px;text-align:center;opacity:.45}
+.sp .st.on{background:#f7c600;opacity:1;box-shadow:0 8px 20px -12px #0f172a99}
+.sp .st .n{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;color:#a07f00;margin:0 0 2px}
+.sp .st.on .n{color:#5a4800}
+.sp .st b{display:block;font-size:14px;font-weight:700;color:#0b0e1a;line-height:1.25}
+.sp .os{background:#2563eb;border-radius:10px;padding:9px 8px;text-align:center;opacity:.45}
+.sp .os.on{opacity:1}
+.sp .os .n{display:block;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#cfe0ff;margin:0 0 2px}
+.sp .os b{display:block;font-size:12.5px;font-weight:700;color:#fff;line-height:1.3}
+.sp .ar{display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;color:#0b0e1a}
+.sp .ar.b{color:#2563eb}
+.sp .vr{display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;color:#2563eb}
+.book{background:var(--soft);border:1px solid #c6d7f5;border-radius:8px;padding:12px 16px;margin:14px 0 6px;font-size:14px;line-height:1.55;color:var(--head)}
+.book b{color:var(--navy)}
+.ss{border:1px solid var(--rule);border-radius:10px;background:var(--desk);padding:14px;margin:12px 0 20px}
+.ss-tabs{display:flex;gap:8px;margin:0 0 12px;flex-wrap:wrap}
+.ss-tab{font:600 13px/1 Inter,system-ui,sans-serif;padding:10px 14px;min-height:40px;border-radius:999px;border:1px solid #cfd6e4;background:#fff;color:var(--navy);cursor:pointer}
+.ss-tab.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.ss-stage{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.ss-stage img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.ss-bar{display:flex;align-items:center;justify-content:center;gap:16px;margin:10px 0}
+.ss-btn{width:44px;height:44px;border-radius:50%;border:1px solid #cfd6e4;background:#fff;color:var(--navy);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.ss-btn:hover{background:var(--soft)}
+.ss-count{font:500 13px/1 Inter,system-ui,sans-serif;color:var(--muted);min-width:110px;text-align:center}
+.ss-thumbs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.ss-th{padding:0;border:2px solid transparent;border-radius:4px;background:none;cursor:pointer;overflow:hidden;line-height:0}
+.ss-th img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+.ss-th.on{border-color:var(--blue)}
+
+/* Session 5 */
+.spr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 12px;margin:34px 0 14px}
+.spc{display:flex;flex-direction:column;gap:6px}
+.sph{background:#16213d;color:#fff;border-radius:6px;padding:8px 10px;text-align:center}
+.sph b{display:block;font-size:13.5px}.sph i{display:block;font-size:12.5px;color:#c9d2e3}
+.spi{border:1px solid #cfd6e4;background:#fff;border-radius:6px;padding:7px 10px;font-size:13px;font-weight:600;color:#16213d;text-align:center;line-height:1.3}
+.spi.h{background:#d8f5e9;border-color:#9fdcc1}
+.spi.ssub{margin-left:14px;font-weight:500}
+.spc.on{position:relative;outline:3px solid #f7c600;outline-offset:5px;border-radius:8px}
+.spc.on .sph{background:#f7c600;color:#0b0e1a}
+.spc.on .sph i{color:#5a4800;font-weight:700}
+.spc.on::before{content:"Today";position:absolute;top:-24px;left:50%;transform:translateX(-50%);background:#0b0e1a;color:#f7c600;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:2px 8px;border-radius:4px;white-space:nowrap}
+.spr .spc:not(.on){opacity:.5}
+.leg{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:#3c4043}
+.leg span{display:inline-flex;align-items:center;gap:6px}
+.leg i{width:14px;height:14px;border-radius:4px;border:1px solid #cfd6e4;background:#fff;display:inline-block}
+.leg i.h{background:#d8f5e9;border-color:#9fdcc1}
+
+.spr.plan .spc:not(.on){opacity:1}
+.sph small{display:block;font-size:11px;font-weight:600;color:#9fb0cf;margin-top:3px;letter-spacing:.02em}
+.spi .rec{display:inline-block;margin-left:6px;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#2868d5;background:#eaf1fc;border-radius:3px;padding:0 5px;vertical-align:1px}
+a.app{font-weight:700;color:var(--link);text-decoration:underline;text-underline-offset:3px}
+a.app:hover{color:var(--navy)}
+.chat{background:#FAF9F5;border:1px solid #E3DACC;border-radius:12px;padding:18px 18px 14px;margin:20px 0 8px;font-family:var(--f-body);display:flex;flex-direction:column;gap:14px}
+.chat-bar{display:flex;align-items:center;gap:8px;font-size:12px;color:#6b6a63;border-bottom:1px solid #E3DACC;padding-bottom:10px;margin-bottom:2px}
+.chat-bar b{color:#141413;font-weight:600}
+.c-ai{display:flex;gap:10px;align-items:flex-start}
+.c-ai svg{flex:none;width:20px;height:20px;margin-top:2px}
+.c-ai .c-t{font-size:14px;line-height:1.6;color:#141413}
+.c-ai .c-t p{margin:0 0 8px;font-size:14px;color:#141413}
+.c-ai .c-t ul{margin:4px 0 8px;padding-left:18px}
+.c-ai .c-t li{font-size:14px;color:#141413;margin:0 0 3px}
+.c-me{align-self:flex-end;background:#F0EEE6;border-radius:12px;padding:9px 14px;font-size:14px;color:#141413;max-width:75%}
+.c-tool{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#6b6a63;background:#fff;border:1px solid #E3DACC;border-radius:8px;padding:4px 9px;margin:0 0 8px}
+.c-tool i{width:7px;height:7px;border-radius:50%;background:#1e7d4f;display:inline-block}
+.vid-page{padding:40px 56px 44px!important}
+.zoom{display:block;position:relative;background:#1a1a1a;border-radius:10px;overflow:hidden;text-decoration:none;box-shadow:0 18px 40px -16px rgba(0,0,0,.45)}
+.zoom-top{display:flex;align-items:center;justify-content:space-between;padding:8px 14px;background:#242424;color:#d6d6d6;font:600 12px/1 var(--f-body)}
+.zoom-top b{color:#fff;font-weight:600}
+.zoom-rec{display:inline-flex;align-items:center;gap:6px;color:#fff;background:rgba(0,0,0,.35);padding:4px 8px;border-radius:4px}
+.zoom-rec:before{content:'';width:8px;height:8px;border-radius:50%;background:#e5484d}
+.zoom-stage{position:relative;aspect-ratio:16/9;background:#000 url(/assets/bootcamp-ryan.jpg) center 30%/cover no-repeat}
+.zoom-stage:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.45))}
+.zoom-name{position:absolute;left:12px;bottom:12px;z-index:2;background:rgba(0,0,0,.6);color:#fff;font:600 13px/1 var(--f-body);padding:6px 9px;border-radius:4px}
+.zoom-play{position:absolute;left:50%;top:50%;z-index:2;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:#16a34a;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .15s}
+.zoom:hover .zoom-play{transform:translate(-50%,-50%) scale(1.07)}
+.zoom-bar{display:flex;align-items:center;justify-content:center;gap:22px;padding:10px 14px;background:#242424;color:#cfcfcf;font:500 11px/1 var(--f-body)}
+.zoom-bar span{display:flex;flex-direction:column;align-items:center;gap:5px}
+.zoom-bar i{display:block;width:18px;height:14px;border:2px solid #cfcfcf;border-radius:3px}
+.zoom-bar .leave{background:#e5484d;color:#fff;padding:7px 12px;border-radius:6px;font-weight:700;margin-left:12px}
+.vid-tiers{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.vid-tier{border:1px solid #e3e6ec;border-radius:8px;padding:16px 18px;font-family:var(--f-body)}
+.vid-tier p{margin:0}
+.vid-tier .k{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#5f6368;margin-bottom:6px}
+.vid-tier .t{font-size:16px;font-weight:700;color:#0B0E1A;margin-bottom:10px}
+.vid-tier .free{display:inline-block;font-size:13px;font-weight:700;color:#1E3A5F;background:#eef2f8;padding:6px 10px;border-radius:6px}
+.vid-tier.pro{border-color:#16a34a;background:#f3fbf5}
+.vid-tier .go{display:inline-block;font-size:14px;font-weight:700;color:#fff;background:#16a34a;padding:8px 14px;border-radius:6px;text-decoration:none}
+.vid-tier .go:hover{background:#15803d}
+@media(max-width:900px){.vid-page{padding:20px 14px 24px!important}.vid-tiers{grid-template-columns:1fr}.zoom-bar{gap:12px}.zoom-bar .opt{display:none}.zoom-play{width:64px;height:64px}}
+p,li,td{overflow-wrap:anywhere}
+.who2 td:first-child{white-space:nowrap;font-weight:600;color:var(--head)}
+.code{white-space:pre-wrap;font-size:12px;line-height:1.55;tab-size:2}
+.eg{border-left:3px solid var(--blue);padding:2px 0 2px 14px;margin:10px 0 18px;font-size:14px;color:var(--text)}
+@media(max-width:700px){.who2 td:first-child{white-space:normal}}
+.hb{margin:14px 0 6px;display:flex;flex-direction:column;gap:5px;border:1px solid #cfd6e4;border-radius:8px;padding:14px 16px;background:#fff}
+.hb-r{display:grid;grid-template-columns:230px 1fr 44px;align-items:center;gap:10px}
+.hb-l{font-size:13px;color:#202124;line-height:1.3}
+.hb-t{display:block;height:16px;background:#eef1f6;border-radius:2px;overflow:hidden}
+.hb-f{display:block;height:100%;background:#2868d5}
+.hb-f.lo{background:#b9cff3}
+.hb-v{font-size:13px;font-weight:600;color:#16213d;text-align:right;font-variant-numeric:tabular-nums}
+.hb-cap{font-size:12px;color:#5f6368;margin:4px 0 16px}
+.sb{margin:14px 0 18px;border:1px solid #cfd6e4;border-radius:8px;padding:6px 16px 12px;background:#fff}
+.sb-l{font-size:13px;font-weight:600;color:#16213d;margin:10px 0 4px}
+.sb-b{display:flex;height:30px;border-radius:3px;overflow:hidden}
+.sb-b span{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden}
+.sb-k{display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0 4px;font-size:12px;color:#3c4043}
+.sb-k i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.c1{background:#16213d}
+.c2{background:#2868d5}
+.c3{background:#8fb0e6}
+.c4{background:#c9d2e3;color:#16213d!important}
+.c5{background:#e8eaed;color:#5f6368!important}
+@media(max-width:700px){.hb-r{grid-template-columns:120px 1fr 40px;gap:6px}.hb-l{font-size:12px}.sb-b span{font-size:10px}}
+
+/* Session 9 additions */
+.tree.arch{margin:34px 0 30px;padding:28px 24px 26px;background:#fff8e1;border:1px solid #f0d98a;border-radius:10px}
+.tree.arch .tr-root{background:#16213d;max-width:320px;padding:12px}
+.tree.arch .tr-line{background:#c9a227;height:20px}
+.tree.arch .tr-row{border-top-color:#c9a227;padding-top:16px;gap:14px}
+.tree.arch .tr-h{color:#8a6d00;font-size:11.5px}
+.tree.arch .tr-i{border-color:#e6d6a0;background:#fff}
+.tree.arch .tr-i.loc{background:#1e7d4f;border-color:#1e7d4f;color:#fff}
+.tree.arch .tr-i.loc span{color:#d4f0e2}
+.arch-pair{display:grid;grid-template-columns:3fr 2fr;gap:16px;align-items:start;margin:34px 0 30px}
+.arch-pair .group-lab{margin-top:0}
+.arch-pair .tree.arch{margin:0!important;padding:20px 12px 18px!important}
+.arch-pair .tree.arch .tr-row{gap:8px}
+@media(max-width:700px){.arch-pair{grid-template-columns:1fr}}
+.opens.cta{margin:16px 0 18px}
+.opens.cta a.app{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--link);font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.opens.cta a.app:hover{color:var(--navy)}
+
+/* Session 10 additions */
+.lk{margin:28px 0 30px;display:flex;flex-direction:column;align-items:stretch;background:#f7f9fc;border:1px solid #dfe3ea;border-radius:8px;padding:22px 20px 16px}
+.rk{display:flex;flex-direction:column;gap:6px;margin:12px auto 2px;width:100%;max-width:220px;text-align:left}
+.rk-r{height:22px;border-radius:4px;background:#fff;border:1px solid #d5dbe6;animation:rk-dn 4s cubic-bezier(.2,.6,.2,1) infinite}
+.rk-r.me{background:#16213d;border-color:#16213d;color:#fff;font-size:11.5px;font-weight:600;line-height:20px;padding:0 8px;display:flex;gap:6px;align-items:center;position:relative;z-index:1;animation-name:rk-up;box-shadow:0 6px 14px -8px rgba(15,23,42,.6)}
+.rk-r.me i{font-style:normal;color:#f7c600;font-weight:700}
+@keyframes rk-up{0%,20%{transform:translateY(84px)}60%,100%{transform:none}}
+@keyframes rk-dn{0%,20%{transform:translateY(-28px)}60%,100%{transform:none}}
+.ai{margin:12px auto 2px;width:100%;max-width:220px;background:#fff;border:1px solid #d5dbe6;border-radius:6px;padding:8px 10px;text-align:left;font-size:11.5px;line-height:1.6;color:#3c4043}
+.ai mark{background:#f7c600;color:#0b0e1a;font-weight:600;border-radius:3px;padding:0 4px;animation:ai-hl 4s ease infinite}
+@keyframes ai-hl{0%,40%{background:transparent;color:#3c4043}70%,100%{background:#f7c600;color:#0b0e1a}}
+@media(prefers-reduced-motion:reduce){.rk-r,.ai mark{animation:none}}
+.lk-row{display:grid;gap:12px}
+.lk-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.lk-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lk-src{background:#fff;border:1px solid #cfd6e4;border-radius:6px;padding:10px 12px;text-align:center}
+.lk-src b,.lk-out b,.lk-page b{display:block;font-size:13.5px;line-height:1.35;color:#16213d}
+.lk-src span,.lk-out span,.lk-page span{display:block;font-size:12px;line-height:1.4;color:#5f6368;margin-top:3px}
+.lk-ar{display:grid;text-align:center;color:var(--blue);font-weight:700;font-size:18px;line-height:28px}
+.lk-ar.a3{grid-template-columns:repeat(3,1fr)}
+.lk-ar.a2{grid-template-columns:repeat(2,1fr)}
+.lk-page{background:#16213d;border-radius:6px;padding:12px 16px;text-align:center;max-width:380px;width:100%;margin:0 auto}
+.lk-page b{color:#fff;font-size:14.5px}
+.lk-page span{color:#c9d2e3}
+.lk-out{background:var(--soft);border:1px solid #b9cff3;border-radius:6px;padding:10px 12px;text-align:center}
+.lk figcaption{text-align:center;margin-top:10px}
+@media(max-width:600px){.lk-3,.lk-2,.lk-ar.a3,.lk-ar.a2{grid-template-columns:1fr}.lk-ar span+span{display:none}}
+.dd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:26px 0 18px}
+.dd-col{border-radius:8px;padding:16px 18px 6px;border:1px solid var(--cell);background:var(--zebra)}
+.dd-col.do{background:#e6f6ee;border-color:#9fdcc1}
+.dd-col.dont{background:#fdeceb;border-color:#f2c2be}
+.dd-col h3{margin:0 0 8px}
+.dd-col ul{margin:0 0 10px}
+.dd-col li{font-size:14px}
+@media(max-width:600px){.dd{grid-template-columns:1fr}}
+.pr-t .fill{background:#fbe7a1;color:#5a4800;font-weight:600;border-radius:3px;padding:0 3px}
+.fill{background:#fff3b0;color:#141413;border-radius:3px;padding:0 3px;font-weight:600}
+.ib{margin:18px 0;padding:18px;background:#f7f9fc;border:1px solid #cfd6e4;border-radius:8px}
+.ib-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ib-addr{background:#fff;border:1px solid #cfd6e4;border-radius:6px;padding:8px 10px;text-align:center;line-height:1.35}
+.ib-k{display:block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ib-addr b{display:block;font-size:13px;color:var(--head);overflow-wrap:anywhere}
+.ib-lines{display:block;width:100%;height:40px}
+.ib-lines path{fill:none;stroke:var(--blue);stroke-width:2}
+.ib-os{position:relative;border:2px solid var(--navy);border-radius:10px;background:#fff;padding:24px 14px 16px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.ib-os-h{position:absolute;top:-12px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ib-os-t{background:var(--navy);color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:2px 10px;line-height:1.6}
+.ib-claude{font-size:12px;font-weight:600;color:#C15F3C;background:#FAF9F5;border:1px solid #E3DACC;border-radius:999px;padding:1px 10px;line-height:1.6}
+.ib-inbox{background:#16213d;border-radius:8px;padding:10px 18px;text-align:center;width:100%;max-width:320px}
+.ib-inbox b{display:block;color:#fff;font-size:14px;line-height:1.4}
+.ib-inbox span{display:block;color:#c9d2e3;font-size:12px;line-height:1.4}
+.ib-down{color:var(--blue);font-weight:700;line-height:1}
+.ib-acts{align-self:stretch;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ib-acts span{background:#FAF9F5;border:1px solid #E3DACC;border-radius:6px;padding:7px 8px;font-size:12.5px;font-weight:600;color:#141413;text-align:center;line-height:1.35}
+.ib-tabs{align-self:stretch}
+.ib-tab{background:var(--soft);border:1px solid #b9cff3;border-radius:6px;padding:6px 8px;text-align:center;line-height:1.35}
+.ib-tab b{display:block;font-size:13px;color:var(--head)}
+.ib-cap{font-size:12.5px;color:var(--muted);margin:12px 0 0;text-align:center}
+@media(max-width:600px){.ib-row,.ib-acts{grid-template-columns:1fr}.ib-lines{display:none}.ib-os{margin-top:24px}}
+.mf{margin:14px 0 18px;display:flex;flex-direction:column;gap:16px}
+.mf-lane{border:1px solid #d6dce8;border-radius:10px;padding:12px 12px 14px;background:#fbfcfe}
+.mf-lt{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#5f6368;margin:0 0 10px}
+.mf-row{display:grid;grid-template-columns:1fr 18px 1fr 18px 1fr 18px 1.15fr;align-items:stretch}
+.mf-b{background:#fff;border:1px solid #cfd6e4;border-radius:8px;padding:9px 9px 10px;min-width:0}
+.mf-b b{display:block;font-size:12.5px;line-height:1.3;color:#16213d}
+.mf-b span{display:block;font-size:11px;line-height:1.4;color:#5f6368;margin-top:3px}
+.mf-b code{font-family:ui-monospace,Menlo,monospace;font-size:10.5px;background:#f1f3f7;border-radius:3px;padding:0 3px;color:#253662;word-break:break-all}
+.mf-b.os{background:#16213d;border-color:#16213d}
+.mf-b.os b{color:#fff}
+.mf-b.os span{color:#c9d2e3}
+.mf-b.os code{background:#253662;color:#e6ebf5}
+.mf-a{display:flex;align-items:center;justify-content:center;color:#2868d5;font-weight:700;font-size:14px}
+.mf-st{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+.mf-st i{font-style:normal;font-size:10.5px;line-height:1.35;color:#3c4043;background:#f4f6fa;border-radius:4px;padding:3px 5px}
+.mf-st i em{font-style:normal;font-weight:700;color:#16213d}
+.mf-side{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.mf-side .mf-b{border-style:dashed}
+.mf-cap{font-size:12px;color:#5f6368;margin:0}
+</style>
+</head>
+<body>
+<div class="aos-bar"><span>Get access to video trainings plus software.</span><a href="https://app.theblueprint.training/checkout-free-trial?plan=month">14-day free trial</a></div>
+<div class="ms">
+<div class="ms-main"><div class="lp-root">
+<main class="page" id="intro"><header class="doc-header"><div class="brand-row"><div class="brand"><svg aria-label="The Blueprint Training" fill="none" height="58" role="img" viewBox="0 0 197 58" width="197" xmlns="http://www.w3.org/2000/svg"> <path clip-rule="evenodd" d="M0 0V5.30833V9.55418V47.4196V56.9742H9.47588H46.5931H56.069V47.4196V25.9902V16.4356H46.5931H40.4178V9.55418V4.2306V0H0ZM9.34483 9.49571H30.9624V16.3984H26.2753H16.7325V25.9827V30.992V40.5758H26.2753H30.9624H40.5052V30.992V25.9827H46.7241V47.4785H9.34483V9.49571ZM24.9195 31.6524H31.1494V25.3219H24.9195V31.6524Z" fill="#253662" fill-rule="evenodd"></path> <path d="M77.7674 14.3236V3.1441H81.798V0.0800781H70.0862V3.1441H74.0956V14.3236H77.7674ZM86.7292 14.3236V8.73387H91.3718V14.3236H95.0436V0.0800781H91.3718V5.62844H86.7292V0.0800781H83.0574V14.3236H86.7292ZM107.825 14.3236V11.4045H101.199V8.58895H106.812V5.66985H101.199V2.99918H107.825V0.0800781H97.527V14.3236H107.825Z" fill="#253662"></path> <path d="M80.1957 36.0424C81.9016 36.0424 83.1272 35.6803 83.8726 34.9561C84.618 34.232 84.9906 33.1537 84.9906 31.7211C84.9906 30.4775 84.7678 29.5723 84.3221 29.0056C83.8764 28.4389 83.1311 28.0374 82.086 27.8013V27.7069C83.0542 27.4865 83.7573 27.0811 84.1953 26.4908C84.6333 25.9004 84.8523 25.0307 84.8523 23.8815C84.8523 22.5119 84.4681 21.4887 83.6997 20.8118C82.9313 20.1348 81.771 19.7964 80.2188 19.7964H72.2427V36.0424H80.1957ZM78.7665 26.2664H76.2307V23.1023H78.7665C79.3659 23.1023 79.8 23.1416 80.069 23.2203C80.3379 23.299 80.5223 23.4486 80.6222 23.669C80.7221 23.8894 80.772 24.2278 80.772 24.6843C80.772 25.1251 80.7183 25.4557 80.6107 25.6761C80.5031 25.8965 80.311 26.05 80.0344 26.1366C79.7577 26.2231 79.3351 26.2664 78.7665 26.2664ZM78.8818 32.7365H76.2307V29.407H78.8818C79.4657 29.407 79.8999 29.4503 80.1842 29.5369C80.4685 29.6235 80.6606 29.7848 80.7605 30.021C80.8604 30.2571 80.9104 30.6192 80.9104 31.1072C80.9104 31.5794 80.8566 31.9258 80.749 32.1462C80.6414 32.3665 80.4493 32.52 80.1727 32.6066C79.8961 32.6932 79.4657 32.7365 78.8818 32.7365ZM98.1535 36.0424V32.5476H91.8602V19.7964H87.8491V36.0424H98.1535ZM106.591 36.2313C108.573 36.2313 110.002 36.0187 110.878 35.5937C111.754 35.1687 112.319 34.4563 112.573 33.4567C112.826 32.4571 112.953 30.871 112.953 28.6986V19.7964H108.942V29.5723C108.942 30.69 108.904 31.4614 108.827 31.8864C108.75 32.3115 108.558 32.5948 108.25 32.7365C107.943 32.8782 107.39 32.949 106.591 32.949C105.792 32.949 105.238 32.8782 104.931 32.7365C104.624 32.5948 104.431 32.3115 104.355 31.8864C104.278 31.4614 104.239 30.69 104.239 29.5723V19.7964H100.228V28.6986C100.228 30.871 100.355 32.4571 100.609 33.4567C100.862 34.4563 101.427 35.1687 102.303 35.5937C103.179 36.0187 104.608 36.2313 106.591 36.2313ZM127.453 36.0424V32.7129H120.215V29.5015H126.347V26.172H120.215V23.1259H127.453V19.7964H116.204V36.0424H127.453ZM134.392 36.0424V30.8238H137.919C139.348 30.8238 140.428 30.5955 141.158 30.139C141.888 29.6825 142.364 29.0686 142.587 28.2972C142.81 27.5258 142.921 26.5341 142.921 25.3219C142.921 24.031 142.802 22.9999 142.564 22.2286C142.326 21.4572 141.845 20.859 141.123 20.4339C140.401 20.0089 139.333 19.7964 137.919 19.7964H130.381V36.0424H134.392ZM136.259 27.5416H134.392V23.1023H136.259C137.089 23.1023 137.677 23.1534 138.023 23.2557C138.368 23.3581 138.595 23.5548 138.703 23.8461C138.81 24.1373 138.864 24.6292 138.864 25.3219C138.864 26.0146 138.81 26.5065 138.703 26.7977C138.595 27.089 138.365 27.2857 138.011 27.3881C137.658 27.4904 137.074 27.5416 136.259 27.5416ZM149.376 36.0424V30.3515H152.165L154.24 36.0424H158.435L155.992 29.8557C156.837 29.4779 157.402 28.8718 157.686 28.0374C157.971 27.2031 158.113 26.2192 158.113 25.0858C158.113 23.8579 157.994 22.8779 157.755 22.1459C157.517 21.4139 157.025 20.8393 156.28 20.4221C155.535 20.005 154.432 19.7964 152.972 19.7964H145.365V36.0424H149.376ZM151.451 27.0929H149.376V23.1023H151.497C152.327 23.1023 152.914 23.1495 153.26 23.2439C153.606 23.3384 153.825 23.5155 153.917 23.7752C154.009 24.035 154.056 24.4797 154.056 25.1094C154.056 25.7233 154.002 26.1602 153.894 26.4199C153.787 26.6797 153.56 26.8568 153.214 26.9512C152.868 27.0457 152.28 27.0929 151.451 27.0929ZM164.982 36.0424V19.7964H160.971V36.0424H164.982ZM172.082 36.0424V26.7623H172.198L177.684 36.0424H181.442V19.7964H177.592V28.2263H177.477L172.382 19.7964H168.256V36.0424H172.082ZM191.838 36.0424V23.2912H196.241V19.7964H183.447V23.2912H187.827V36.0424H191.838Z" fill="#2868D5"></path> <path d="M78.7141 56.8715V45.1056H82.6757V41.8809H71.1643V45.1056H75.1051V56.8715H78.7141ZM87.5641 56.8715V51.6204H90.0738L91.9405 56.8715H95.7154L93.5168 51.1628C94.2773 50.8142 94.7855 50.255 95.0413 49.4851C95.2971 48.7152 95.425 47.8074 95.425 46.7615C95.425 45.6285 95.3178 44.7243 95.1035 44.0488C94.8892 43.3734 94.4467 42.8432 93.7761 42.4583C93.1054 42.0733 92.1133 41.8809 90.7997 41.8809H83.9551V56.8715H87.5641ZM89.4308 48.6135H87.5641V44.9313H89.4723C90.219 44.9313 90.7479 44.9748 91.059 45.062C91.3701 45.1492 91.5671 45.3126 91.6501 45.5522C91.7331 45.7919 91.7746 46.2023 91.7746 46.7833C91.7746 47.3498 91.7262 47.7529 91.6294 47.9926C91.5326 48.2322 91.3286 48.3957 91.0175 48.4828C90.7064 48.57 90.1775 48.6135 89.4308 48.6135ZM99.7534 56.8715L100.562 54.0389H105.644L106.494 56.8715H110.165L105.602 41.8809H100.707L96.1444 56.8715H99.7534ZM104.794 50.9667H101.392L103.03 45.2363H103.134L104.794 50.9667ZM114.867 56.8715V41.8809H111.258V56.8715H114.867ZM120.71 56.8715V48.3085H120.813L125.75 56.8715H129.131V41.8809H125.667V49.6594H125.563L120.979 41.8809H117.267V56.8715H120.71ZM135.139 56.8715V41.8809H131.53V56.8715H135.139ZM140.982 56.8715V48.3085H141.085L146.022 56.8715H149.402V41.8809H145.939V49.6594H145.835L141.251 41.8809H137.538V56.8715H140.982ZM157.879 57.0458C158.584 57.0458 159.404 56.9986 160.337 56.9041C161.27 56.8097 162.096 56.6899 162.815 56.5446V48.1124H157.485V50.9885H159.455V53.9954C158.999 54.0389 158.522 54.0607 158.024 54.0607C157.125 54.0607 156.479 53.9445 156.085 53.7121C155.691 53.4797 155.432 53.0548 155.307 52.4375C155.183 51.8201 155.12 50.7997 155.12 49.3762C155.12 47.8074 155.203 46.7252 155.369 46.1296C155.535 45.5341 155.871 45.16 156.375 45.0075C156.88 44.855 157.817 44.7787 159.186 44.7787C160.015 44.7787 161.205 44.8804 162.753 45.0838V42.2077C162.532 42.1351 161.917 42.0334 160.907 41.9026C159.898 41.7719 158.882 41.7065 157.858 41.7065C156.075 41.7065 154.733 41.9353 153.835 42.3929C152.936 42.8505 152.317 43.6131 151.978 44.6807C151.639 45.7483 151.47 47.3135 151.47 49.3762C151.47 51.5841 151.636 53.2146 151.968 54.2677C152.3 55.3208 152.908 56.0471 153.793 56.4466C154.678 56.846 156.04 57.0458 157.879 57.0458Z" fill="#253662"></path> </svg></div></div></header><h1>Session 10: Link Building</h1>
+<p class="group-lab">Intro</p><ol class="agenda" start="1" style="counter-reset:ag 0"><li>Why links still matter</li></ol>
+<p class="group-lab">Part 1 · Planning: build the list</p><ol class="agenda" start="2" style="counter-reset:ag 1"><li>The two tiers and what each one costs</li><li>Tier 2 · Foundation links</li><li>Tier 1 · Press placements, steps 1 and 2: the story and the press release</li><li>Tier 1 · Press placements, steps 3 and 4: prospecting, then MediaLister</li></ol>
+<p class="group-lab">Part 2 · Execution: Claude builds them off the list</p><ol class="agenda" start="6" style="counter-reset:ag 5"><li>The outreach address</li><li>The monthly link plan</li><li>Claude builds the links in Agency OS</li><li>Track links and outreach in Agency OS</li><li>Check the links and report them</li></ol>
+<p class="group-lab">Wrap-up</p><ol class="agenda" start="11" style="counter-reset:ag 10"><li>Action items + Q&amp;A</li></ol></main>
+<main class="page" id="why-links-still-matter"><section class="slide"><p class="kicker">INTRO · WHY LINKS STILL MATTER</p><h2>Content gets you in the race. Links decide who wins it.</h2>
+<ul>
+<li><strong>Google says so itself.</strong> Its <a href="https://www.google.com/search/howsearchworks/algorithms/" target="_blank" rel="noopener">How Search Works page</a> names one of the quality signals it ranks by: whether other prominent websites link to or refer to the content</li>
+<li><strong>The court records confirm it.</strong> <a href="https://www.seroundtable.com/court-doc-google-search-40051.html" target="_blank" rel="noopener">Documents from the U.S. v. Google antitrust case (2025)</a> show PageRank, which is built on links, is still part of Google's page quality score, and that the number of links pointing to a page feeds its popularity signal</li>
+<li><strong>AI answers follow mentions.</strong> <a href="https://ahrefs.com/blog/ai-overview-brand-correlation/" target="_blank" rel="noopener">An Ahrefs study of 75,000 brands (May 2025)</a> found mentions of a brand across the web had the strongest link to showing up in Google's AI Overviews (0.664 correlation), ahead of backlinks (0.218). One story in the local paper earns a link and a mention at once</li>
+<li><strong>Links and mentions build the brand too.</strong> Rankings aside, every time real local news and industry sites name a small business, more people hear of it, and it starts to look like the obvious choice</li></ul>
+<figure class="lk"><div class="lk-row lk-3"><div class="lk-src"><b>Local news feature</b><span>Links to the site and names the business</span></div><div class="lk-src"><b>Industry or legal site</b><span>A resource page or guest article</span></div><div class="lk-src"><b>Chamber or local directory</b><span>A listing with a link back</span></div></div><div class="lk-ar a3" aria-hidden="true"><span>↓</span><span>↓</span><span>↓</span></div><div class="lk-page"><b>The client's website</b><span>Each link is a vote: a trusted site vouching for the page</span></div><div class="lk-ar a2" aria-hidden="true"><span>↓</span><span>↓</span></div><div class="lk-row lk-2"><div class="lk-out"><b>Google ranks it higher</b><span>Of two equally good answers, the one more sites point to wins</span><div class="rk" aria-hidden="true"><div class="rk-r me"><i>↑</i>The client's site</div><div class="rk-r"></div><div class="rk-r"></div><div class="rk-r"></div></div></div><div class="lk-out"><b>AI answers name the business</b><span>ChatGPT and Google's AI answers recommend businesses other trusted sites mention</span><div class="ai" aria-hidden="true">Top picks nearby: <mark>The client's business</mark>, plus two others</div></div></div><figcaption>A link from a site with real readers passes trust. A link from a site nobody reads passes almost none.</figcaption></figure>
+<div class="dd"><div class="dd-col do"><h3>What we do</h3><ul>
+<li>Earn links from local news, industry and legal sites, and the chamber or local directories</li>
+<li>Pick sites with real readers, the ones the client's buyers actually read</li>
+<li>Fix and write the pages first, then point links at them</li></ul></div><div class="dd-col dont"><h3>What we don't do</h3><ul>
+<li>Buy cheap link packages, private blog networks or "1,000 links for $99"</li>
+<li>Chase domain rating on sites with no real readers</li>
+<li>Build links to pages that aren't ready yet</li></ul></div></div>
+<p class="book"><b>The rule:</b> every link should be one you'd be happy for the client to click on and read. If the site has no real audience, it isn't worth the money.</p></section></main>
+<main class="page" id="the-two-tiers"><section class="slide"><p class="kicker">INTRO · THE TWO TIERS</p><h2>Every link falls into one of two tiers</h2>
+<p>The tiers are about how much authority and brand a link carries, and what it costs. Every client gets both, in a different mix depending on the retainer.</p>
+<p><strong>Link building runs in two parts.</strong> Part 1 is planning: for each tier you build a vetted list of opportunities and add the keepers to the client&#39;s Outreach tab in Agency OS as Identified. Nothing gets pitched or signed up for yet. Part 2 is execution: Claude works that list in Agency OS, from the client&#39;s outreach address, and builds the links one row at a time.</p>
+<div class="tbl"><table><thead><tr><th>Tier</th><th>What it is</th><th>Typical cost</th><th>Where it points</th></tr></thead><tbody>
+<tr><td><strong>Tier 2</strong><br>Foundation</td><td>Directories, profiles, citations, the chamber, associations, sponsorships and suppliers</td><td>Mostly free, though some carry a cost</td><td>The homepage or the location page</td></tr>
+<tr><td><strong>Tier 1</strong><br>Press placements</td><td>The client&#39;s story on real news sites: a press release through a premium service, placements found by prospecting local news and industry sites, and MediaLister when you need more</td><td>Free to $500 for most, up to several thousand for outlets like Forbes</td><td>The homepage and the service and location pages</td></tr>
+</tbody></table></div>
+<p class="book"><b>Why two tiers, not three:</b> we used to teach Tier 1 press links and Tier 2 contextual links, like guest posts, as separate tiers. Contextual links are mostly a thing of the past. What moves the needle in both AI search and regular SEO is the best press placement you can get, so press placements are now one tier.</p>
+<h3>The order</h3><ol class="steps">
+<li><strong>Tier 2 first, in month one.</strong> It&#39;s cheap, it&#39;s fast, and a business missing its basic profiles looks fake to Google and to AI</li>
+<li><strong>Tier 1 every month after.</strong> A press release once a quarter, and prospected or MediaLister placements in between. This is the work that moves rankings and AI answers</li></ol>
+<h3>Paying for links</h3>
+<p>Placements cost real money every month, so the client has to fund them. There are two ways to do it.</p>
+<p class="book"><b>This isn't buying links.</b> The cheap packages, private blog networks and "1,000 links for $99" from the intro sell the link itself, on sites nobody reads. Here the money pays for a real placement: an article on a site with real readers, a sponsorship, a membership or a press feature, where the link comes with the coverage. Same test as before: would you be happy for the client to click it and read it?</p>
+<p class="group-lab">Option 1, preferred: a separate link expense fee</p>
+<p>Pitch the link budget as its own monthly expense line in the proposal, on top of your fee, the same way ad spend sits apart from management. The client sees exactly what goes to placements, and your fee stays yours. Here's what each budget buys:</p><div class="tbl"><table><thead><tr><th>Link budget a month</th><th>Typical mix</th></tr></thead><tbody>
+<tr><td>Under $1,000</td><td>Tier 2 cleanup, then 2 to 3 press placements</td></tr>
+<tr><td>$1,000 to $2,500</td><td>4 to 6 press placements, with a press release once a quarter</td></tr>
+<tr><td>$2,500 and up</td><td>6 or more press placements and a press release every month</td></tr></tbody></table></div>
+<p class="group-lab">Option 2: a share of the retainer</p>
+<p>If the client won't take a separate fee, set aside a fixed share of the retainer for links and tell them the number up front, so they know part of what they pay goes straight to placements.</p>
+<div class="tbl"><table><thead><tr><th>Monthly retainer</th><th>Share to links</th><th>Link budget a month</th><th>What it buys</th></tr></thead><tbody>
+<tr><td>$1,500 to $2,500</td><td>20%</td><td>$300 to $500</td><td>Tier 2 cleanup, then 1 to 2 press placements</td></tr>
+<tr><td>$2,500 to $5,000</td><td>25%</td><td>$625 to $1,250</td><td>2 to 3 press placements</td></tr>
+<tr><td>$5,000 to $10,000</td><td>30%</td><td>$1,500 to $3,000</td><td>4 to 6 press placements, with a press release once a quarter</td></tr>
+<tr><td>$10,000 and up</td><td>30 to 35%</td><td>$3,000 and up</td><td>6 or more press placements and a press release every month</td></tr></tbody></table></div>
+<p class="note">Under $1,500 a month, a share of the retainer barely covers Tier 2. Push for the separate expense fee instead.</p></section></main>
+<main class="page" id="tier-2-foundation-links"><section class="slide"><p class="kicker">PART 1 · PLANNING&nbsp;</p><h2>Tier 2 Links</h2>
+<p>Plan the list of foundation (Tier 2) links the client should have, vet it and add it to their Outreach tab. Claude builds them in Part 2.</p>
+<ul><li><strong>The big profiles:</strong> Google Business Profile, Apple Maps, Bing Places, Yelp, the BBB, Facebook, LinkedIn</li>
+<li><strong>Citations:</strong> the directory cleanup from Session 8 (the citation vendor handles it, per location)</li>
+<li><strong>Industry directories:</strong> the ones your client's customers actually use, like Angi and HomeAdvisor for home services or the state dental association for a dentist</li>
+<li><strong>The relationships they already have:</strong> the chamber of commerce, trade associations, suppliers and manufacturers with dealer or installer pages, local sponsorships (the youth league, the charity 5K)</li>
+<li><strong>Expert and review sites:</strong> Expertise, Three Best Rated and similar "best in city" lists, when the client qualifies</li></ul>
+<h3>Why do this first?</h3><ul>
+<li>It's mostly free, and it's foundational to the campaign</li>
+<li>The same name, address and phone across all of them is a local ranking signal (Session 8)</li>
+<li>The relationship links are the strongest links a small business can get, and almost nobody asks for them</li></ul>
+<p class="book"><b>The question to ask the owner:</b> who do you buy from, who do you sponsor, and what groups are you in? Every answer goes on the list.</p><div class="prompt"><div class="pr-h"><span class="pr-l"><svg class="pr-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.6 6.2 5.6-3.3-3.3 5.6 6.2 1.6-6.2 1.6 3.3 5.6-5.6-3.3L12 23.5l-1.6-6.2-5.6 3.3 3.3-5.6L1.9 13.4l6.2-1.6-3.3-5.6 5.6 3.3z" fill="#D97757"></path></svg>Claude prompt · Find the foundation links</span><button class="pr-copy" type="button">Copy</button></div><div class="pr-t">Find the foundation links for <span class="fill"><mark class="fill">[business]</mark></span> (<span class="fill"><mark class="fill">[website]</mark></span>), a <span class="fill"><mark class="fill">[type of business]</mark></span> in <span class="fill"><mark class="fill">[city]</mark></span>.<br><br>1. List the profiles every business like this should have, and check which ones they already have.<br>2. List the industry directories and associations for this industry in <span class="fill"><mark class="fill">[state]</mark></span>.<br>3. List their suppliers, manufacturers and local groups that publish member, dealer or sponsor pages (ask me if you need the names).<br>4. Give me one table: site, link type, free or paid, whether they already have it, and the sign-up link.<br>Don't add anything to Agency OS yet. I'll tell you which ones to keep.<br><br>No em dashes.</div></div>
+<h3>From the list to Agency OS</h3><ol class="steps">
+<li><strong>Review the list with Claude.</strong> Cut anything paid you won't buy, anything the client already has, and any site with no real audience. Five minutes</li>
+<li><strong>Add the keepers to the client's Outreach tab.</strong> Tell Claude which rows to keep and it adds them with outreach_add, as Identified, each with its type, priority and next action. Anything already on the list is skipped, so nothing goes in twice</li>
+<li><strong>It lands on the project plan as one task.</strong> Agency OS adds a single "Build Tier 2 links" task with each site as a subtask, never a task per site. A subtask completes when its link is verified live</li>
+<li><strong>That's the plan.</strong> The list sits on the Outreach tab as Identified, and nothing has been signed up for yet. Claude builds each one in Part 2</li></ol>
+<div class="prompt"><div class="pr-h"><span class="pr-l">Claude prompt · Add the approved foundation links</span><button class="pr-copy" type="button">Copy</button></div><div class="pr-t">Add these foundation links to <span class="fill"><mark class="fill">[client]</mark></span>'s Outreach tab in Agency OS: <span class="fill"><mark class="fill">[the rows you're keeping, or "all but rows 4 and 9"]</mark></span>.<br><br>Add each as Identified with its type, priority, website and a next action ("Build the profile", "Ask the owner for the supplier contact"). If one costs money, put the price in cost and the reason in needs_you. Skip anything already on the tab, and tell me what you skipped.<br><br>No em dashes.</div></div></section></main>
+<main class="page" id="tier-1-press-placements-story-and-press-release"><section class="slide"><p class="kicker">PART 1 · PLANNING&nbsp;</p><h2>Tier 1 Links</h2>
+<p>Tier 1 is press placements: the client's name on real news sites. These are the links that move the needle in AI search and regular SEO. It runs in four steps:</p>
+<ol class="steps">
+<li><strong>Get a story from the client</strong></li>
+<li><strong>Submit a press release</strong> through a premium service</li>
+<li><strong>Prospect press placements with Claude:</strong> local news and industry sites you can place on directly, cheaper because there's no middleman (next slide)</li>
+<li><strong>Use MediaLister</strong> for what prospecting can't find, and to scale when a client needs a lot of links (next slide)</li></ol>
+<h3>Step 1: get a story from the client</h3><ul>
+<li><strong>Anything of interest the business can tell.</strong> Most owners think nothing is happening. Something always is: use the table below to find it</li>
+<li><strong>One story a quarter</strong> is enough. The same story feeds the press release and the placements in steps 3 and 4</li></ul>
+<p class="group-lab">Where to find a story</p><div class="tbl"><table><thead><tr><th>Area</th><th>Story ideas</th></tr></thead><tbody>
+<tr><td><strong>People</strong></td><td>A new hire or promotion, a staff anniversary, a new license, certification or award, the owner's story of why they started the business</td></tr>
+<tr><td><strong>The business</strong></td><td>A new service, location or vehicle, longer hours, a renovation or new equipment, a business anniversary, a rebrand or new website</td></tr>
+<tr><td><strong>Community</strong></td><td>Sponsoring a local team or event, a charity drive, a volunteer day, a free class or workshop, a scholarship, a partnership with another local business</td></tr>
+<tr><td><strong>Customers</strong></td><td>A customer result or before and after, a big or unusual job finished, a milestone like the 1,000th customer, a local landmark they worked on</td></tr>
+<tr><td><strong>Expertise</strong></td><td>The data piece from Session 9, seasonal advice (a roofer before storm season, an HVAC company before summer), the owner's take on a local problem, a new law or rule and what it means for locals</td></tr>
+<tr><td><strong>Events</strong></td><td>A grand opening or open house, an event they host or speak at, a giveaway, a trade show or industry conference they attend</td></tr>
+</tbody></table></div>
+<p class="group-lab">Questions to ask the client</p><ul>
+<li>What's new since we last talked: people, services, equipment, hours?</li>
+<li>What are you doing in the community, even if it feels small?</li>
+<li>What job or customer this quarter are you proudest of?</li>
+<li>What do customers ask you about most right now?</li>
+<li>What's coming up in the next three months?</li></ul>
+<h3>Step 2: submit a press release</h3><p>Write the release with Claude from the client's story, then submit it through one of these two. Both place it on premium news sites that are indexed in Google News.</p>
+<div class="tbl"><table><thead><tr><th>Service</th><th>Price</th><th>Use it when</th></tr></thead><tbody>
+<tr><td><strong>Press Ranger</strong><br>pressranger.com</td><td>From about $299 a release</td><td>The default. Guaranteed placements on Business Insider, MarketWatch, Yahoo Finance and AP News. Built for agencies, at a price that fits a small business</td></tr>
+<tr><td><strong>PR Newswire</strong><br>prnewswire.com</td><td>About $805 and up for a national release, plus a $195 yearly membership</td><td>The strongest stories. The wire newsrooms trust most, feeding AP, Yahoo Finance and Google News directly, so a real editor might pick the story up</td></tr></tbody></table></div>
+<p class="note">Prices are from the services' rate cards and 2026 buyer reports. Check the current price before you quote a client.</p>
+<ul><li><strong>What the placements are:</strong> the release runs in the press release section of each site (for example apnews.com/press-release/), labeled as a press release, and the links are usually nofollow. You get the outlet's name, a Google News listing and a source AI search picks up</li>
+<li><strong>Log every placement:</strong> both services send a report of the sites that ran the release. Add each one to the client's Links tab</li></ul>
+<h3>From the list to Agency OS</h3><ol class="steps">
+<li><strong>Add the press release to the Outreach tab</strong> as Identified, type publication, tier 1, with the service and its price. On the project plan it becomes a subtask of the one "Build Tier 1 links" task, next to the placements from steps 3 and 4</li>
+<li><strong>It costs money,</strong> so it goes in Needs you with its price, to be approved against the client's link budget before anything is bought</li></ol>
+<div class="prompt"><div class="pr-h"><span class="pr-l"><svg class="pr-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.6 6.2 5.6-3.3-3.3 5.6 6.2 1.6-6.2 1.6 3.3 5.6-5.6-3.3L12 23.5l-1.6-6.2-5.6 3.3 3.3-5.6L1.9 13.4l6.2-1.6-3.3-5.6 5.6 3.3z" fill="#D97757"></path></svg>Claude prompt · Add the press release</span><button class="pr-copy" type="button">Copy</button></div><div class="pr-t">Add the Tier 1 press release for <mark class="fill">[client]</mark> to their Outreach tab in Agency OS.<br><br>The story: <mark class="fill">[the client's story: news, a milestone, a project or anything of interest]</mark>.<br><br>Add one row: organization "Press Ranger" (or "PR Newswire" for a strong story), type publication, tier 1, next action "Press release", the price in cost and "Approve against the link budget" in needs_you. Skip it if it's already on the tab.<br><br>No em dashes.</div></div></section></main>
+<main class="page" id="tier-1-prospecting-and-medialister"><section class="slide"><p class="kicker">PART 1 · PLANNING · TIER 1 Prospecting</p><h2>Prospecting for opportunities in Claude</h2>
+<p>The press release is the base. Steps 3 and 4 build the rest of the client's press placements, from the same story.</p>
+<h3>Step 3: prospect press placements with Claude</h3><p>Find local news sites, city magazines and industry sites that take sponsored articles, guest columns or news, and place on them directly. Going straight to the site is cheaper than buying the same placement through a marketplace.</p><ul>
+<li><strong>Local sites:</strong> local news, city magazines, neighborhood blogs and event sites in each market the client serves</li>
+<li><strong>Industry sites:</strong> trade publications and blogs your client's customers read</li>
+<li><strong>Your link database:</strong> every site you've placed on before, with its price and contact, so you don't start from zero for the next client</li></ul>
+<p>Prospecting starts with local search. Many local and state sites say openly that they take sponsored posts, guest posts or press submissions, and search operators find them.</p><div class="prompt"><div class="pr-h"><span class="pr-l"><svg class="pr-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.6 6.2 5.6-3.3-3.3 5.6 6.2 1.6-6.2 1.6 3.3 5.6-5.6-3.3L12 23.5l-1.6-6.2-5.6 3.3 3.3-5.6L1.9 13.4l6.2-1.6-3.3-5.6 5.6 3.3z" fill="#D97757"></path></svg>Claude prompt · Press placement search</span><button class="pr-copy" type="button">Copy</button></div><div class="pr-t">Find press placement targets for <mark class="fill">[business]</mark> (<mark class="fill">[website]</mark>).<br><br>Locations: <mark class="fill">[city 1]</mark>, <mark class="fill">[city 2]</mark>, <mark class="fill">[city 3]</mark>, or <mark class="fill">[state]</mark> for statewide<br>Industry words: <mark class="fill">[industry]</mark>, <mark class="fill">[service]</mark><br><br>1. Build the searches. Pair every location with each of these phrases: "submit a story", "submit news", "press release submission", "press submissions", "press kit", "media kit", "advertise with us", "sponsored post", "sponsored content", "guest post", "write for us", "contribute", "pitch us", "submit a pitch", "submit an event". Run each as a plain search and with operators, for example: "<mark class="fill">[city]</mark>" intitle:"advertise with us", "<mark class="fill">[city]</mark>" inurl:media-kit, "<mark class="fill">[state]</mark>" "sponsored post" <mark class="fill">[industry]</mark>, "<mark class="fill">[city]</mark>" inurl:write-for-us.<br><br>2. Keep local and regional sites only: local news, city and regional magazines, neighborhood blogs, event sites, chambers and community sites, plus industry sites that cover the state. Drop national directories, review sites, marketplaces, social media and <mark class="fill">[website]</mark> itself.<br><br>3. Drop sites that write about everything&nbsp;(casinos, crypto, loans) and pages full of paid posts.<br><br>4. Merge duplicates across searches.<br><br>5. Give me one table, best first: domain, location it covers, what it accepts (sponsored post, guest post, press submission, advertising), the page you found it on, price or media kit link if listed, and the contact.<br><br>Don't add anything to Agency OS yet. I'll tell you which ones to keep.<br><br>No em dashes.</div></div>
+
+<h3>How to vet a site</h3><div class="tbl"><table><thead><tr><th>Check</th><th>Keep it</th><th>Skip it</th></tr></thead><tbody>
+<tr><td>Traffic</td><td>Real traffic: people actually read it</td><td>No traffic at all</td></tr>
+<tr><td>Topic</td><td>Local to the market, or about the client's industry</td><td>Writes about everything: casinos, crypto, pets, loans</td></tr>
+<tr><td>The page</td><td>A real article people would read</td><td>A "write for us" page full of paid posts</td></tr>
+<tr><td>Price</td><td>In line with what similar sites charge</td><td>Far above it, or suspiciously cheap</td></tr></tbody></table></div>
+<h3>Step 4: MediaLister for the rest, and for scale</h3><p>When prospecting can't find enough, or a client needs a lot of links, use MediaLister. It lists thousands of outlets with their prices, from low-cost local sites all the way up to outlets like Forbes, so you can buy the placement outright. Many of the sites prospecting finds are on MediaLister too: buy direct when the site's own price is lower.</p><ol class="steps">
+<li><strong>Have Claude search MediaLister</strong> for outlets in the client's market and industry, and shortlist them with their prices</li>
+<li><strong>Vet every outlet</strong> with the table above before you pay</li>
+<li><strong>Use it to scale:</strong> when a client needs dozens or hundreds of links, MediaLister is how you get them without months of outreach</li></ol>
+<h3>From the list to Agency OS</h3><ol class="steps">
+<li><strong>Review the list with Claude.</strong> Run every site through the table above and cut the ones that fail</li>
+<li><strong>Mark the route for each keeper:</strong> a pitch, a paid placement direct with the site, or a MediaLister placement, with its price</li>
+<li><strong>Add the keepers to the Outreach tab</strong> as Identified, tier 1, each with its type, route, price, contact and the client page it should point to. On the project plan they become subtasks of the one "Build Tier 1 links" task</li>
+<li><strong>That's the plan.</strong> Nothing has been pitched or bought yet. Claude works the list in Part 2</li></ol>
+<div class="prompt"><div class="pr-h"><span class="pr-l"><svg class="pr-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.6 6.2 5.6-3.3-3.3 5.6 6.2 1.6-6.2 1.6 3.3 5.6-5.6-3.3L12 23.5l-1.6-6.2-5.6 3.3 3.3-5.6L1.9 13.4l6.2-1.6-3.3-5.6 5.6 3.3z" fill="#D97757"></path></svg>Claude prompt · Add the press placements</span><button class="pr-copy" type="button">Copy</button></div><div class="pr-t">Add these press placements to <mark class="fill">[client]</mark>'s Outreach tab in Agency OS: <mark class="fill">[the rows you're keeping]</mark>.<br><br>Add each as Identified, tier 1, with its type, priority, website and contact. In next action, put the route: "Pitch", "Paid placement" or "MediaLister placement". Put the target page from the content roadmap on each. If it costs money, put the price in cost and the reason in needs_you. Skip anything already on the tab, and tell me what you skipped.<br><br>No em dashes.</div></div></section></main>
+<main class="page" id="the-outreach-address"><section class="slide"><p class="kicker">INTRO · THE OUTREACH ADDRESS</p><h2>Acquiring links requires an email address, each client needs to provide you with one</h2>
+<p>Before Claude builds a single link off the list, decide where the work lives. Nearly every link in this session starts the same way: you sign up for a profile, confirm an email or pitch an editor. Each one ties the link to an email address, and that address decides who owns the profile, where replies go and whether anyone reads the pitch.</p>
+<p>Get it wrong and you lose all three: pitches get ignored, replies scatter across inboxes, and the client loses access to their own profiles when they leave. So before any outreach starts, every client gets one address.</p>
+<p>Profiles, directory sign-ups, verification emails and pitches all need an email address. Use one the client owns: <strong>links@theirdomain.com</strong>.</p>
+<h3>Why not a burner or your own inbox</h3><ul>
+<li><strong>Burners get blocked.</strong> Free and brand-new addresses get flagged as spam, and many directories and partner programs reject them</li>
+<li><strong>The client owns the profiles.</strong> The logins sit on their domain, so they keep everything if they ever leave</li>
+<li><strong>Editors trust it.</strong> A pitch from press@thebusiness.com gets read. One from a random Gmail gets ignored</li></ul>
+<h3>How the outreach email flows</h3>
+<div class="mf">
+<div class="mf-lane"><p class="mf-lt">Mail coming in</p>
+<div class="mf-row">
+<div class="mf-b"><b>A directory, editor or partner writes back</b><span>A reply, a "verify your email", an approval</span></div>
+<div class="mf-a" aria-hidden="true">→</div>
+<div class="mf-b"><b>press@ on the client's domain</b><span>e.g. press@roofing.com. The client owns it</span></div>
+<div class="mf-a" aria-hidden="true">→</div>
+<div class="mf-b os"><b>Agency OS inbound address</b><span>links@ forwards here. Copy it from Settings › Integrations</span></div>
+<div class="mf-a" aria-hidden="true">→</div>
+<div class="mf-b"><b>The client's Outreach tab</b><span>Filed on the client and the row it answers:</span>
+<div class="mf-st"><i>A reply → <em>Follow-up required</em></i><i>"Verify your email" → <em>Verification required</em></i><i>"Approved" or "now live" → <em>Accepted</em></i></div></div>
+</div></div>
+<div class="mf-lane"><p class="mf-lt">Mail going out</p>
+<div class="mf-row">
+<div class="mf-b"><b>You or Claude write the pitch</b><span>In the row's side panel, or Claude with outreach_send, after you approve the angle</span></div>
+<div class="mf-a" aria-hidden="true">→</div>
+<div class="mf-b"><b>Your Gmail sends it</b><span>As the client's address, once links@ is added under "Send mail as"</span></div>
+<div class="mf-a" aria-hidden="true">→</div>
+<div class="mf-b os"><b>The editor gets it, Agency OS gets a copy</b><span>It arrives from the client's links@ address. The copy logs your side of the thread on the client</span></div>
+<div class="mf-a" aria-hidden="true">→</div>
+<div class="mf-b"><b>The row moves on</b><span>Status: Outreach sent. Follow-up set 10 days out, and the editor's reply comes back through the top lane</span></div>
+</div></div>
+<div class="mf-side">
+<div class="mf-b"><b>Check it works</b><span>On the Outreach tab, click Send a test. When the forward is right it shows "receiving" within a minute</span></div>
+<div class="mf-b"><b>See every client at once</b><span>Settings › Integrations › Outreach inbox lists each client's address and whether mail is arriving</span></div>
+</div>
+<p class="mf-cap">One inbox for every client, whether you have 5 or 500. Nobody logs in to 500 mailboxes: everything lands in Agency OS.</p>
+</div>
+<h3>Setting it up</h3><ol class="steps">
+<li><strong>Ideally at onboarding,</strong> the client creates links@theirdomain.com as an alias or group in Google Workspace or Microsoft 365, forwarding to your Agency OS inbound address (copy it from Settings › Integrations › Outreach inbox). Onboarding can feel overwhelming, so this can also happen later, before outreach starts</li>
+<li><strong>Add the address</strong> on the client's Links › Outreach tab, then click <strong>Send a test</strong>. It reads "receiving" once the forward works</li>
+<li><strong>Add it to your Gmail once,</strong> under Settings › Accounts › "Send mail as". Gmail's confirmation email comes back through the same forward, so you'll find it on the Outreach tab</li>
+<li><strong>From then on, Claude works through Agency OS.</strong> It reads what came in, sends as the client's address, and keeps every row's status and follow-up date current</li></ol>
+<p class="book"><b>The rule:</b> never sign a client up for anything with a personal or burner address. If you can't log in for them next year, it isn't their profile.</p>
+<div class="prompt"><div class="pr-h"><span class="pr-l">Claude prompt · Ask the client for the outreach address</span><button class="pr-copy" type="button">Copy</button></div><div class="pr-t">Write a short email to our client contact at <mark class="fill">[business]</mark> asking them to create links@<mark class="fill">[domain]</mark> and forward it to <mark class="fill">[your Agency OS inbound address]</mark>.<br><br>Give step-by-step instructions for <mark class="fill">[Google Workspace or Microsoft 365]</mark>. Explain in one line why we use their domain: they own every profile we build. Ask them to reply once it's done.<br><br>Keep it under 120 words. No em dashes.</div></div></section></main>
+<main class="page" id="the-monthly-link-plan"><section class="slide"><p class="kicker">PART 2 · EXECUTION · THE MONTHLY LINK PLAN</p><h2>The monthly link plan</h2>
+<p>Links run as part of the client's project plan (Session 6). Each tier is one task on the plan, with every site on the Outreach list as a subtask inside it. Agency OS adds the subtasks itself when sites go on the list, so the plan never fills up with a task per site.</p>
+<ol class="steps"><li><strong>Month one: Build Tier 2 links.</strong> One task with every foundation site as a subtask, plus one task for the citation order</li>
+<li><strong>Every month after: Build Tier 1 links.</strong> One task with every press placement as a subtask: the quarter's press release, the prospected placements and any MediaLister placements, each with its target page from the content roadmap</li>
+<li><strong>Point links at what's ready.</strong> The service pages and location pages from Session 9, once they're published, and the homepage</li></ol>
+<div class="prompt"><div class="pr-h"><span class="pr-l"><svg class="pr-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.6 6.2 5.6-3.3-3.3 5.6 6.2 1.6-6.2 1.6 3.3 5.6-5.6-3.3L12 23.5l-1.6-6.2-5.6 3.3 3.3-5.6L1.9 13.4l6.2-1.6-3.3-5.6 5.6 3.3z" fill="#D97757"></path></svg>Claude prompt · Add the link tasks to the plan</span><button class="pr-copy" type="button">Copy</button></div><div class="pr-t">Add this month's link tasks to <mark class="fill">[client]</mark>'s project plan in Agency OS.<br><br>1. Read the Outreach tab and the content roadmap first.<br>2. Month one: add a Build Tier 2 links task, with every foundation site on the list as a subtask, plus one task for the citation order.<br>3. Every month after: add a Build Tier 1 links task, with the press release and every press placement on the list as a subtask, each with its target page from the roadmap.<br>4. Only point links at pages that are published, or the homepage.<br>5. Set an owner and due date on each task, and don't add a task per site.<br><br>Show me the tasks before you save them. No em dashes.</div></div>
+<h3>Who does the work</h3><div class="tbl"><table><thead><tr><th>Step</th><th>Who</th></tr></thead><tbody>
+<tr><td>Building and vetting the list (Part 1)</td><td>Claude, with you checking the list</td></tr>
+<tr><td>Sign-ups, pitches, follow-ups and feature drafts (Part 2)</td><td>Claude, from the outreach address, once you approve the angle</td></tr>
+<tr><td>Citations</td><td>The citation vendor</td></tr>
+<tr><td>Buying placements</td><td>You, with the client's link budget</td></tr>
+<tr><td>Logging the link</td><td>Whoever completes the task, in Agency OS</td></tr></tbody></table></div></section></main>
+<main class="page" id="claude-builds-the-links"><section class="slide"><p class="kicker">PART 2 · EXECUTION · CLAUDE BUILDS THE LINKS</p><h2>Claude builds the links off the list in Agency OS</h2>
+<p>Planning left every client with a vetted list on their Outreach tab, every row marked Identified. Execution is working that list, and Claude does most of it in Agency OS, from the client's outreach address. It doesn't look for new sites here. It only builds what's on the list.</p>
+<h3>What Claude does on each tier</h3><div class="tbl"><table><thead><tr><th>Tier</th><th>Claude does it</th><th>Needs you</th></tr></thead><tbody>
+<tr><td><strong>Tier 2</strong><br>Foundation</td><td>Signs up for each profile with links@ on the client's domain, fills in the details from the client in Agency OS and confirms the verification emails</td><td>Paid listings, and any one-time code or CAPTCHA on a sign-up</td></tr>
+<tr><td><strong>Tier 1</strong><br>Press placements</td><td>Writes the press release and the article for each placement from the client's story, pitches the prospected sites from links@ once you approve the angle, and sends the follow-ups when they're due</td><td>Approving every draft, and paying for the press release, sponsored articles and MediaLister placements</td></tr></tbody></table></div>
+<h3>How each row moves</h3><ol class="steps">
+<li><strong>Identified:</strong> on the list from Part 1, not touched yet</li>
+<li><strong>Outreach sent or application submitted:</strong> Claude has pitched it or signed up, and a follow-up is set 10 days out</li>
+<li><strong>Replies come back on their own.</strong> A reply, a verification email or an approval lands on the right row through the outreach address</li>
+<li><strong>Live only when it's verified.</strong> Once the placement is up, Claude checks the page for the link. Only then does the row move to Live links</li></ol>
+<h3>The rules Claude writes to</h3><ul>
+<li><strong>A feature, not a guest post.</strong> "How [Business] is changing AC repair in Tampa" beats "5 tips to keep your AC running"</li>
+<li><strong>The business name in the title,</strong> first if the outlet allows it</li>
+<li><strong>The anchor:</strong> mostly the business name or the plain URL, with the service phrase on a few. Never the same exact-match phrase every time</li>
+<li><strong>One link,</strong> to the target page on the row</li></ul>
+<p class="book"><b>Run it every week, per client.</b> One prompt clears the list as far as it can go, and everything that needs a person lands in Needs you. That's the only part you touch.</p><div class="prompt"><div class="pr-h"><span class="pr-l"><svg class="pr-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.6 6.2 5.6-3.3-3.3 5.6 6.2 1.6-6.2 1.6 3.3 5.6-5.6-3.3L12 23.5l-1.6-6.2-5.6 3.3 3.3-5.6L1.9 13.4l6.2-1.6-3.3-5.6 5.6 3.3z" fill="#D97757"></path></svg>Claude prompt · Build the links off the list</span><button class="pr-copy" type="button">Copy</button></div><div class="pr-t">Work <mark class="fill">[client]</mark>'s Outreach tab in Agency OS. Build the links on the list. Don't add new opportunities.<br><br>1. Check the outreach inbox for replies since the last run, and update each row's status, next action and follow-up date.<br><br>2. Tier 2 rows: sign up with links@<mark class="fill">[domain]</mark>, fill in the profile from the client's details in Agency OS and confirm the verification emails. Stop at any payment, code or CAPTCHA and put it in needs_you.<br><br>3. Tier 1 rows: draft the press release and the article or pitch for each placement from the client's story, and show me before anything goes out. Once I approve, send the pitches from the outreach address and the follow-ups that are due. Don't buy anything.<br><br>4. When a placement is up, check the page for the link and mark it live.<br><br>5. Finish with a list of what needs me.<br><br>No em dashes.</div></div><div class="prompt"><div class="pr-h"><span class="pr-l"><svg class="pr-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.6 6.2 5.6-3.3-3.3 5.6 6.2 1.6-6.2 1.6 3.3 5.6-5.6-3.3L12 23.5l-1.6-6.2-5.6 3.3 3.3-5.6L1.9 13.4l6.2-1.6-3.3-5.6 5.6 3.3z" fill="#D97757"></path></svg>Claude prompt · Write the press feature</span><button class="pr-copy" type="button">Copy</button></div><div class="pr-t">Write a press feature on <mark class="fill">[business]</mark> for <mark class="fill">[outlet]</mark>.<br><br>The story: <mark class="fill">[the data piece, milestone or project]</mark>.<br>Read <mark class="fill">[website]</mark> and the client's writing profile in Agency OS first.<br><br>1. Give me three headlines, each starting with the business name.<br>2. Write it as a feature on the business: what it is doing and the problem it is solving for <mark class="fill">[city]</mark>, with a quote from <mark class="fill">[owner]</mark>.<br>3. 600 to 800 words, one link to <mark class="fill">[target page]</mark> with the business name as the anchor.<br><br>Show me the draft before anything is submitted. No em dashes.</div></div></section></main>
+<main class="page" id="track-links-and-outreach-in-agency-os"><section class="slide"><p class="kicker">PART 2 · EXECUTION · TRACK LINKS AND OUTREACH</p><h2>Track links and outreach in Agency OS</h2>
+<p>Every link lives in one place: the <strong>Links</strong> grid. Each client has a Links tab with two views: <strong>Live links</strong> (every link that&#39;s placed and verified) and <strong>Outreach</strong> (every site you&#39;re pitching, applying to or signing up for). The <strong>Links</strong> page in the left menu is the master list across every client.</p>
+<figure><img src="/link-building-process/s10img/aos-links.jpg" alt="The Links page in Agency OS: total links, live links, clients and total cost, then one row per link with client, status, date, type, domain, cost, live article URL, target page and anchor"><figcaption>The Links page: every link across every client, with the totals at the top</figcaption></figure>
+<h3>What each row holds</h3><div class="tbl"><table><thead><tr><th>Column</th><th>What goes in it</th></tr></thead><tbody>
+<tr><td>Status</td><td>Where it is: reply pending, pitched, price offered, draft, scheduled, live, rejected or dead</td></tr>
+<tr><td>Date</td><td>The day it went live</td></tr>
+<tr><td>Type</td><td>The tier or kind of link: press feature, sponsored post, guest post, directory</td></tr>
+<tr><td>Domain and live URL</td><td>The site, and the exact page the link sits on</td></tr>
+<tr><td>Target page and anchor</td><td>The client page it points to, and the words linked</td></tr>
+<tr><td>Cost</td><td>What the placement cost, so spend adds up per client</td></tr></tbody></table></div>
+<h3>The Outreach tab</h3><ul>
+<li><strong>One row per opportunity:</strong> the site, its type (directory, partner, publication, association, podcast), priority, contact, date contacted, next action, follow-up date and cost</li>
+<li><strong>Statuses:</strong> identified, outreach sent, application submitted, awaiting response, verification required, follow-up required, accepted, live, on hold, rejected or skipped</li>
+<li><strong>It runs on the outreach address.</strong> Pitches go out from the client&#39;s links@ address, and replies land on the right row by themselves</li>
+<li><strong>Needs you:</strong> anything that costs money, needs a contract or needs the owner (a bio, a talk topic) is pulled to the top for you to decide</li>
+<li><strong>Live means verified.</strong> When a placement goes up, the link check confirms it, and only then does the row move to Live links</li></ul>
+<h3>Three ways a link gets in</h3><ol class="steps">
+<li><strong>Complete the link task.</strong> Fill in the "Acquired link" fields on the task in the project plan. When you mark it done, the row lands on the client's Links tab. Nobody types it twice</li>
+<li><strong>Add it on the grid.</strong> Click Add link and fill the row in. Every cell edits in place and saves on its own</li>
+<li><strong>Have Claude check them first.</strong> Paste the live URLs and Claude opens each page, confirms the link is there and hands you the row to add</li></ol>
+<p class="book"><b>The client sees it too:</b> turn on Links in the client portal settings and every live link shows up in their portal, so they never have to ask what they're paying for.</p><div class="prompt"><div class="pr-h"><span class="pr-l"><svg class="pr-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.6 6.2 5.6-3.3-3.3 5.6 6.2 1.6-6.2 1.6 3.3 5.6-5.6-3.3L12 23.5l-1.6-6.2-5.6 3.3 3.3-5.6L1.9 13.4l6.2-1.6-3.3-5.6 5.6 3.3z" fill="#D97757"></path></svg>Claude prompt · Check new links before you log them</span><button class="pr-copy" type="button">Copy</button></div><div class="pr-t">Check these new links for <mark class="fill">[client]</mark>:<br><br><mark class="fill">[paste the live URLs, with the cost of each]</mark><br><br>For each one, open the page and find the link to <mark class="fill">[client website]</mark>. Tell me if it is missing, nofollow or pointing at the wrong page. Then give me one row per link, ready for the Links tab: domain, live URL, target page, anchor, type, cost and today&#39;s date. No em dashes.</div></div></section></main>
+<main class="page" id="check-the-links-and-report-them"><section class="slide"><p class="kicker">PART 2 · EXECUTION · CHECK AND REPORT</p><h2>Check the links and report them</h2>
+<h3>Every month</h3><ul class="checks">
+<li><strong>Still live:</strong> every link from the last 12 months is still on the page and still followed</li>
+<li><strong>Indexed:</strong> Google has the page the link sits on. A link on a page Google never found does nothing</li>
+<li><strong>Anchors balanced:</strong> mostly the business name and plain URLs</li>
+<li><strong>Spend on budget:</strong> the month's total on the Links page matches the link budget</li>
+<li><strong>Vendor work checked:</strong> any list a vendor sends gets the same vetting as your own targets before you pay</li></ul>
+<h3>What the client cares about</h3><ul>
+<li>Not the number of links. Whether the pages the links point to are moving: rankings, traffic and leads for those pages</li>
+<li>The press features, as proof: send the link the day it goes live</li></ul><div class="prompt"><div class="pr-h"><span class="pr-l"><svg class="pr-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.6 6.2 5.6-3.3-3.3 5.6 6.2 1.6-6.2 1.6 3.3 5.6-5.6-3.3L12 23.5l-1.6-6.2-5.6 3.3 3.3-5.6L1.9 13.4l6.2-1.6-3.3-5.6 5.6 3.3z" fill="#D97757"></path></svg>Claude prompt · Monthly link check</span><button class="pr-copy" type="button">Copy</button></div><div class="pr-t">Run the monthly link check for <mark class="fill">[client]</mark>.<br><br>1. Pull every link on their Links tab from the last 12 months.<br>2. Open each live URL: is the link still there, still followed, and pointing at the right page? Is the page indexed?<br>3. Show the anchor mix (business name, URL, service phrases).<br>4. Total this month&#39;s spend against the link budget of <mark class="fill">[amount]</mark>.<br>5. List anything dead or broken with what to do about it.<br><br>Change nothing in Agency OS without my yes. No em dashes.</div></div></section></main>
+<main class="page" id="before-session-11"><section class="slide"><p class="kicker">BEFORE SESSION 11</p><h2>Action items</h2><ul class="checks">
+<li><strong>Plan:</strong> ask the owner who they buy from, sponsor and belong to, and build the Tier 2 foundation list for one client</li>
+<li><strong>Plan:</strong> run the press placement search for that client, vet the top 20 and add the keepers to their Outreach tab</li>
+<li><strong>Add the link tasks</strong> to the client's project plan for the next three months</li>
+<li><strong>Get the outreach address set up</strong> for one client and add it on their Links tab</li>
+<li><strong>Execute:</strong> run "Build the links off the list" once for that client and clear its Needs you items</li>
+<li><strong>Log every existing link</strong> on the client's Links tab</li>
+<li><strong>Get one story</strong> from the client for the Tier 1 press release</li></ul></section><section class="slide"><h2>Q&amp;A</h2><ul><li>Ask anything from today</li><li>Next, Session 11: The Paid Model, LSAs and PPC</li></ul></section></main>
+</div><nav class="ms-pager" aria-label="Sessions"><a class="prev" href="/seo-content-process/"><small>Previous</small>Session 9: Content</a><span></span></nav></div>
+</div>
+<script>
+document.addEventListener('click',function(e){var b=e.target.closest('.pr-copy');if(b){var t=b.closest('.prompt').querySelector('.pr-t').innerText;navigator.clipboard.writeText(t).then(function(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1500)});return}
+if(e.target.closest('.ms-menu')){document.body.classList.toggle('ms-open');return}
+if(e.target.closest('.ms-left a')){document.body.classList.remove('ms-open')}});
+(function(){var links=[].slice.call(document.querySelectorAll('.ms-toc a,.ms-inline-toc a'));var secs=[].slice.call(document.querySelectorAll('.ms-main .page[id]'));if(!('IntersectionObserver' in window))return;
+var cur=null;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)cur=e.target.id});links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur)})},{rootMargin:'-20% 0px -70% 0px'});secs.forEach(function(s){io.observe(s)})})();
+</script>
+</body>
+</html>
